@@ -3,7 +3,32 @@ title = 'France'
 date = 2026-09-01T09:00:00-07:00
 draft = false
 type = 'countries'
-layout = 'country-2'
+layout = 'country-3'
+lst_curiosities = [
+    "Fourteen African countries continue to use the CFA franc, a currency created during French colonial rule and still pegged to the euro with a guarantee from the French Treasury.",
+    "France has experienced two empires, two constitutional monarchies, five republics and numerous uprisingssince 1789. The current Fifth Republic, established in 1958 by Charles de Gaulle, is France's longest-lasting republican regime.",
+    "France has one of Europe's strictest interpretations of secularism (laïcité), shaping debates on religion, immigration and integration across the EU.",
+    "France has the largest Exclusive Economic Zone (EEZ) in the world due to overseas territories from its colonial past.",
+    "Nearly 3 million French citizens live outside in overseas departments and collectivities, meaning part of the EU is in South America, the Caribbean, the Indian Ocean and the Pacific.",
+]
+h_introducing = 'Introducing '
+h_explore = 'Explore key actors'
+h_institutions = 'Institutions'
+h_academics = 'Academics'
+h_learningabout = ' Learning&nbsp;about&nbsp;EU'
+h_thinktanks = 'Think&nbsp;Tanks'
+h_readings = 'Readings'
+h_core_readings = 'Core Readings'
+h_national_coordination = 'National Coordination'
+h_national_institutions = 'National Institutions'
+h_european_institutions = 'European Institutions'
+h_media = 'Media'
+btn_read_more = 'Read more'
+badge_selection = 'About this selection'
+i_institutions = 'National actors shaping and representing member state&#39;s interests'
+i_academics = 'Scholars researching and commenting on EU affairs'
+i_learningabout = ' Prominent organisations that inform or train the public about the EU National Europedirect office'
+i_thinktanks = 'Institutions shaping national debates on EU-related topics'
 short = 'France has 68 million inhabitants, representing 15% of the EU’s population. Although it is traditionally a centralised state based in the capital, Paris, it has undergone decentralisation and, since 2016, has consisted of 13 metropolitan and 5 overseas regions. As a semi-presidential republic, its constitution (1958) combines a directly elected president with a prime minister who is accountable to parliament. France was a founding member of the ECSC (1951), the EEC and Euratom (1957). Together with Germany, France has been the driving force behind the integration while also stressing national sovereignty.'
 +++
 

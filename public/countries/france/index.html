@@ -117,19 +117,15 @@
 
 <div class="mx-auto mt-12 max-w-5xl px-6" onload="pickCuriosity()">
   <div class="mb-12">
-    <h1 class="font-irvin text-4xl font-semibold text-blue-400">France</h1>
+    <h1 class="font-irvin text-4xl font-semibold text-blue-400">
+      France
+    </h1>
   </div>
 
   
   <div class="text-3xl font-caslon text-slate-500" id="curiosity"></div>
   <script>
-    let curiosities = [
-      "Fourteen African countries continue to use the CFA franc, a currency created during French colonial rule and still pegged to the euro with a guarantee from the French Treasury.",
-      "France has experienced two empires, two constitutional monarchies, five republics and numerous uprisingssince 1789. The current Fifth Republic, established in 1958 by Charles de Gaulle, is France's longest-lasting republican regime.",
-      "France has one of Europe's strictest interpretations of secularism (laïcité), shaping debates on religion, immigration and integration across the EU.",
-      "France has the largest Exclusive Economic Zone (EEZ) in the world due to overseas territories from its colonial past.",
-      "Nearly 3 million French citizens live outside in overseas departments and collectivities, meaning part of the EU is in South America, the Caribbean, the Indian Ocean and the Pacific.",
-    ];
+    let curiosities = ["Fourteen African countries continue to use the CFA franc, a currency created during French colonial rule and still pegged to the euro with a guarantee from the French Treasury.","France has experienced two empires, two constitutional monarchies, five republics and numerous uprisingssince 1789. The current Fifth Republic, established in 1958 by Charles de Gaulle, is France's longest-lasting republican regime.","France has one of Europe's strictest interpretations of secularism (laïcité), shaping debates on religion, immigration and integration across the EU.","France has the largest Exclusive Economic Zone (EEZ) in the world due to overseas territories from its colonial past.","Nearly 3 million French citizens live outside in overseas departments and collectivities, meaning part of the EU is in South America, the Caribbean, the Indian Ocean and the Pacific."];
     let i = Math.floor(Math.random() * curiosities.length);
     const content = document.getElementById("curiosity");
     content.innerHTML =
@@ -149,7 +145,7 @@
           class="tablabel inline-block py-4 border-b text-blue-400 border-blue-400"
           id="1"
         >
-          Introducing France
+          Introducing  France
         </div>
       </li>
       <li>
@@ -157,12 +153,12 @@
           class="tablabel inline-block border-transparent py-4 border-b text-blue-950 hover:text-blue-400 hover:border-blue-400"
           id="2"
         >
-          Explore key actors<span
-            class="ml-3 inline-block font-sans rounded border-1 border-green-700 text-green-700 px-1 text-xs hover:bg-green-700 hover:text-white"
+          Explore key actors
+            <div id="badge-selection"
+            class="ml-3 hidden font-sans rounded border-1 border-green-700 text-green-700 px-1 text-xs hover:bg-green-700 hover:text-white"
             ><a href='/methodology/#key_actors' target="_blank"
-              >How did we select?</a
-            ></span
-          >
+              >About this selection</a>
+            </div>
         </div>
       </li>
     </ul>
@@ -190,364 +186,238 @@
   </div>
 
   
-  <div class="grid grid-cols-2 tabdiv gap-6 hidden" id="tabdiv-2">
-    <div>
-      <button
-        id="11"
-        class="w-full flex justify-between py-6 border-b border-slate-300 text-blue-400"
-      >
-        Institutions
-        <span class="text-sm inline-block text-slate-500 text-right ml-4"
-          ><svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke-width="1.5"
-            stroke="currentColor"
-            class="size-6 inline"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
-            />
-          </svg>
-          The official channels through which a member state’s interests are
-          represented in the EU</span
+  <div
+    class="grid grid-cols-1 md:grid-cols-2 tabdiv gap-y-0 md:gap-x-6 hidden"
+    id="tabdiv-2"
+  >
+    <button
+      id="11"
+      class="w-full flex justify-between py-6 border-b border-slate-300 text-blue-400 md:col-start-1 md:row-start-1"
+    >
+      Institutions
+      <span class="text-sm inline-block text-slate-500 text-right ml-4"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 inline"
         >
-      </button>
-      <div
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
+          />
+        </svg>
+        National actors shaping and representing member state&#39;s interests</span
       >
-        <ul class="list-disc">
-          <li class="hover:text-blue-400">
-            <a
-              href="https://ue.diplomatie.gouv.fr/representation-permanente-de-la-france-aupres-de-lunion-europeenne"
-              target="_blank"
-              >Federal Council</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.diplomatie.gouv.fr/en" target="_blank"
-              >Ministry</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.assemblee-nationale.fr/dyn/europe-et-international"
-              target="_blank"
-              >National parliament – EU committee(s) </a
-            ><br />
-            <span class="text-sm"
-              >Committee responsible scrutinizing EU affairs</span
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://onu.delegfrance.org/-France-at-the-United-Nations-"
-              target="_blank"
-              >PermRep</a
-            >
-          </li>
-        </ul>
-      </div>
-      <button
-        id="12"
-        class="w-full flex justify-between items-center py-6 text-blue-950 border-b border-slate-300 hover:text-blue-400"
+    </button>
+    <div
+      id="contentdiv-11"
+      class="pt-6 contentdiv overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
+    >
+      <ul
+        class="ml-4 list-outside list-disc text-slate-500 border-l-4 border-blue-400 pl-6"
       >
-        Academics
-        <span class="text-sm inline-block text-gray-100 hover:text-blue-400 text-right ml-4"
-          ><svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke-width="1.5"
-            stroke="currentColor"
-            class="size-6 inline"
+        <li class="hover:text-blue-400">
+          <a
+            href="https://ue.diplomatie.gouv.fr/representation-permanente-de-la-france-aupres-de-lunion-europeenne"
+            target="_blank"
+            >Federal Council</a
           >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
-            />
-          </svg>
-          Selection of scholars who regularly comment on European affairs in
-          national media</span
-        >
-      </button>
-      <div
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
-      >
-        <ul class="list-disc">
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo.fr/cevipof/fr/annuaire/costa-olivier/"
-              target="_blank"
-              >Dr. Olivier Costa – Sciences Po / CNRS</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo-aix.fr/en/teachers/dorota-dakowska/"
-              target="_blank"
-              >Prof. Dr. Dorota Dakowska – Sciences Po Aix</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo.fr/ceri/fr/annuaire/lequesne-christian/"
-              target="_blank"
-              >Prof. Dr. Christian Lequesne – Sciences Po</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://espol.school/en/team/pierre-haroche/"
-              target="_blank"
-              >Assoc. Prof. Dr. Pierre Haroche – Université catholique de
-              Lille</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo-lyon.fr/personnel/cecile-robert/"
-              target="_blank"
-              >Prof. Dr. Cécile Robert – Sciences Po Lyon</a
-            >
-          </li>
-        </ul>
-      </div>
-      <button
-        id="13"
-        class="w-full flex justify-between items-center py-6 text-blue-950 border-b border-slate-300 hover:text-blue-400"
-      >
-        Learning&nbsp;about&nbsp;EU
-        <span class="text-sm inline-block text-slate-500 text-right ml-4"
-          ><svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke-width="1.5"
-            stroke="currentColor"
-            class="size-6 inline"
+        </li>
+        <li class="hover:text-blue-400">
+          <a href="https://www.diplomatie.gouv.fr/en" target="_blank"
+            >Ministry</a
           >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
-            />
-          </svg>
-          Prominent organisations that inform or train the public about the
-          EU</span
-        >
-      </button>
-      <div
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
-      >
-        <ul class="list-disc">
-          <li class="hover:text-blue-400">
-            <a
-              href="https://france.representation.ec.europa.eu/points-de-contact-en-france_fr"
-              target="_blank"
-              >National Europedirect office </a
+        </li>
+        <li class="hover:text-blue-400">
+          <a
+            href="https://www.assemblee-nationale.fr/dyn/europe-et-international"
+            target="_blank"
+            >National parliament – EU committee(s) </a
+          ><br />
+          <span class="text-sm"
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6 inline"
             >
-          </li>
-        </ul>
-      </div>
-      <button
-        id="14"
-        class="w-full flex justify-between items-center py-6 text-blue-950 border-b border-slate-300 hover:text-blue-400"
-      >
-        Think&nbsp;Tanks
-        <span class="text-sm inline-block text-slate-500 text-right ml-4"
-          ><svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke-width="1.5"
-            stroke="currentColor"
-            class="size-6 inline"
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
+              />
+            </svg>
+            Committee responsible scrutinizing EU affairs</span
           >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
-            />
-          </svg>
-          Institutions actively shaping the national debate on European
-          matters</span
-        >
-      </button>
-      <div
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
-      >
-        <ul class="list-disc">
-          <li class="hover:text-blue-400">
-            <a href="https://www.ifri.org/fr" target="_blank">Think Tank</a>
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.frstrategie.org/" target="_blank"
-              >Think Tank</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.institutmontaigne.org/en" target="_blank"
-              >Think Tank</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.ofce.fr/" target="_blank">Think Tank</a>
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://cae-eco.fr/" target="_blank">Think Tank</a>
-          </li>
-        </ul>
-      </div>
+        </li>
+        <li class="hover:text-blue-400">
+          <a
+            href="https://onu.delegfrance.org/-France-at-the-United-Nations-"
+            target="_blank"
+            >PermRep</a
+          >
+        </li>
+      </ul>
     </div>
-
-    
-    <div>
-      <div
-        id="contentdiv-11"
-        class="pt-6 contentdiv overflow-hidden transition-all duration-300 ease-in-out"
-      >
-        <ul
-          class="ml-4 list-outside list-disc text-slate-500 border-l-4 border-blue-400 pl-6"
+    <button
+      id="12"
+      class="w-full flex justify-between items-center py-6 text-blue-950 border-b border-slate-300 hover:text-blue-400 md:col-start-1 md:row-start-2"
+    >
+      Academics
+      <span
+        class="text-sm inline-block text-slate-500 text-right ml-4"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 inline"
         >
-          <li class="hover:text-blue-400">
-            <a
-              href="https://ue.diplomatie.gouv.fr/representation-permanente-de-la-france-aupres-de-lunion-europeenne"
-              target="_blank"
-              >Federal Council</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.diplomatie.gouv.fr/en" target="_blank"
-              >Ministry</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.assemblee-nationale.fr/dyn/europe-et-international"
-              target="_blank"
-              >National parliament – EU committee(s) </a
-            ><br />
-            <span class="text-sm"
-              ><svg
-                xmlns="http://www.w3.org/2000/svg"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke-width="1.5"
-                stroke="currentColor"
-                class="size-6 inline"
-              >
-                <path
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                  d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
-                />
-              </svg>
-              Committee responsible scrutinizing EU affairs</span
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://onu.delegfrance.org/-France-at-the-United-Nations-"
-              target="_blank"
-              >PermRep</a
-            >
-          </li>
-        </ul>
-      </div>
-      <div
-        id="contentdiv-12"
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
+          />
+        </svg>
+        Scholars researching and commenting on EU affairs</span
       >
-        <ul
-          class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
-        >
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo.fr/cevipof/fr/annuaire/costa-olivier/"
-              target="_blank"
-              >Dr. Olivier Costa – Sciences Po / CNRS</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo-aix.fr/en/teachers/dorota-dakowska/"
-              target="_blank"
-              >Prof. Dr. Dorota Dakowska – Sciences Po Aix</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo.fr/ceri/fr/annuaire/lequesne-christian/"
-              target="_blank"
-              >Prof. Dr. Christian Lequesne – Sciences Po</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://espol.school/en/team/pierre-haroche/"
-              target="_blank"
-              >Assoc. Prof. Dr. Pierre Haroche – Université catholique de
-              Lille</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a
-              href="https://www.sciencespo-lyon.fr/personnel/cecile-robert/"
-              target="_blank"
-              >Prof. Dr. Cécile Robert – Sciences Po Lyon</a
-            >
-          </li>
-        </ul>
-      </div>
-      <div
-        id="contentdiv-13"
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+    </button>
+    <div
+      id="contentdiv-12"
+      class="pt-6 contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
+    >
+      <ul
+        class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
       >
-        <ul
-          class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
+        <li class="hover:text-blue-400">
+          <a
+            href="https://www.sciencespo.fr/cevipof/fr/annuaire/costa-olivier/"
+            target="_blank"
+            >Dr. Olivier Costa – Sciences Po / CNRS</a
+          >
+        </li>
+        <li class="hover:text-blue-400">
+          <a
+            href="https://www.sciencespo-aix.fr/en/teachers/dorota-dakowska/"
+            target="_blank"
+            >Prof. Dr. Dorota Dakowska – Sciences Po Aix</a
+          >
+        </li>
+        <li class="hover:text-blue-400">
+          <a
+            href="https://www.sciencespo.fr/ceri/fr/annuaire/lequesne-christian/"
+            target="_blank"
+            >Prof. Dr. Christian Lequesne – Sciences Po</a
+          >
+        </li>
+        <li class="hover:text-blue-400">
+          <a href="https://espol.school/en/team/pierre-haroche/" target="_blank"
+            >Assoc. Prof. Dr. Pierre Haroche – Université catholique de Lille</a
+          >
+        </li>
+        <li class="hover:text-blue-400">
+          <a
+            href="https://www.sciencespo-lyon.fr/personnel/cecile-robert/"
+            target="_blank"
+            >Prof. Dr. Cécile Robert – Sciences Po Lyon</a
+          >
+        </li>
+      </ul>
+    </div>
+    <button
+      id="13"
+      class="w-full flex justify-between items-center py-6 text-blue-950 border-b border-slate-300 hover:text-blue-400 md:col-start-1 md:row-start-3"
+    >
+       Learning&nbsp;about&nbsp;EU
+      <span class="text-sm inline-block text-slate-500 text-right ml-4"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 inline"
         >
-          <li class="hover:text-blue-400">
-            <a
-              href="https://france.representation.ec.europa.eu/points-de-contact-en-france_fr"
-              target="_blank"
-              >National Europedirect office </a
-            >
-          </li>
-        </ul>
-      </div>
-      <div
-        id="contentdiv-14"
-        class="contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out"
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
+          />
+        </svg>
+         Prominent organisations that inform or train the public about the EU National Europedirect office</span
       >
-        <ul
-          class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
+    </button>
+    <div
+      id="contentdiv-13"
+      class="pt-6 contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
+    >
+      <ul
+        class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
+      >
+        <li class="hover:text-blue-400">
+          <a
+            href="https://france.representation.ec.europa.eu/points-de-contact-en-france_fr"
+            target="_blank"
+            >National Europedirect office </a
+          >
+        </li>
+      </ul>
+    </div>
+    <button
+      id="14"
+      class="w-full flex justify-between items-center py-6 text-blue-950 border-b border-slate-300 hover:text-blue-400 md:col-start-1 md:row-start-4"
+    >
+      Think&nbsp;Tanks
+      <span class="text-sm inline-block text-slate-500 text-right ml-4"
+        ><svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="1.5"
+          stroke="currentColor"
+          class="size-6 inline"
         >
-          <li class="hover:text-blue-400">
-            <a href="https://www.ifri.org/fr" target="_blank">Think Tank</a>
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.frstrategie.org/" target="_blank"
-              >Think Tank</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.institutmontaigne.org/en" target="_blank"
-              >Think Tank</a
-            >
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://www.ofce.fr/" target="_blank">Think Tank</a>
-          </li>
-          <li class="hover:text-blue-400">
-            <a href="https://cae-eco.fr/" target="_blank">Think Tank</a>
-          </li>
-        </ul>
-      </div>
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
+          />
+        </svg>
+        Institutions shaping national debates on EU-related topics</span
+      >
+    </button>
+    <div
+      id="contentdiv-14"
+      class="pt-6 contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
+    >
+      <ul
+        class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
+      >
+        <li class="hover:text-blue-400">
+          <a href="https://www.ifri.org/fr" target="_blank">Think Tank</a>
+        </li>
+        <li class="hover:text-blue-400">
+          <a href="https://www.frstrategie.org/" target="_blank">Think Tank</a>
+        </li>
+        <li class="hover:text-blue-400">
+          <a href="https://www.institutmontaigne.org/en" target="_blank"
+            >Think Tank</a
+          >
+        </li>
+        <li class="hover:text-blue-400">
+          <a href="https://www.ofce.fr/" target="_blank">Think Tank</a>
+        </li>
+        <li class="hover:text-blue-400">
+          <a href="https://cae-eco.fr/" target="_blank">Think Tank</a>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
@@ -561,7 +431,7 @@
       <span
         class="ml-3 inline-block font-sans rounded border-1 border-green-700 text-green-700 px-1 text-xs hover:bg-green-700 hover:text-white"
         ><a href='/methodology/#library' target="_blank"
-          >How did we select?</a
+          >About this selection</a
         ></span
       >
     </h1>
@@ -619,21 +489,21 @@
         <div class="pt-6">
                 
           <ul class="pl-4 list-disc">
-                                  
+                
             <li class="hover:text-blue-400">
               <a href="http://www.jstor.org.mu.idm.oclc.org/stable/j.ctt21216gd.8" target="_blank">
-                KAUPPI, NIILO -     <span class="font-medium">France’s European Policy</span
+                Kauppi, Nillo -     <span class="font-medium">France’s European Policy</span
                 > <i>Democracy, social resources and political power in the European Union</i> (2005)</a
               >
             </li>
-                                                        
+                                                                                
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1057/s41253-022-00203-y" target="_blank">
                 Bora, Salih Isik - Schramm, Lucas -     <span class="font-medium">Toward a more ‘sovereign’ Europe? Domestic, bilateral, and European factors to explain France’s (growing) influence on EU politics, 2017–2022</span
                 >  (2023)</a
               >
             </li>
-                                      
+                                
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1007/978-1-137-28913-1_8" target="_blank">
                 Thomas, Anja - Tacea, Angela - Hefftler, Claudia - Neuhold, Christine - Rozenberg, Olivier - Smith, Julie -     <span class="font-medium">The French Parliament and the European Union: ‘Shadow Control’ through the Government Majority</span
@@ -677,7 +547,7 @@
             </svg>
           </span>
         </div>
-        <div class="inline">National coordination</div>
+        <div class="inline">National Coordination</div>
       </div>
       <span
         id="icon-12"
@@ -705,7 +575,7 @@
         <div class="pt-6">
                 
           <ul class="pl-4 list-disc">
-                                                            
+                                                                  
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1080/13597569408420914" target="_blank">
                 Mazey, Sonia -    <span class="font-medium">French regions and the European Union</span
@@ -719,7 +589,7 @@
                 >  (1997)</a
               >
             </li>
-                                                    
+                                              
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1007/978-1-137-28913-1_8" target="_blank">
                 Thomas, Anja - Tacea, Angela - Hefftler, Claudia - Neuhold, Christine - Rozenberg, Olivier - Smith, Julie -    <span class="font-medium">The French Parliament and the European Union: ‘Shadow Control’ through the Government Majority</span
@@ -791,35 +661,35 @@
         <div class="pt-6">
                 
           <ul class="pl-4 list-disc">
-                          
+                  
+            <li class="hover:text-blue-400">
+              <a href="http://www.jstor.org.mu.idm.oclc.org/stable/j.ctt21216gd.8" target="_blank">
+                Kauppi, Nillo -    <span class="font-medium">France’s European Policy</span
+                > <i>Democracy, social resources and political power in the European Union</i> (2005)</a
+              >
+            </li>
+                  
+            <li class="hover:text-blue-400">
+              <a href="http://www.jstor.org.mu.idm.oclc.org/stable/4407130" target="_blank">
+                Cole, Alistair - Drake, Helen -    <span class="font-medium">Europeanisation of French Politics?</span
+                >  (1998)</a
+              >
+            </li>
+                                  
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1007/978-1-349-26584-8_4" target="_blank">
                 Guyomarch, Alain - Machin, Howard - Ritchie, Ella - Guyomarch, Alain - Machin, Howard - Ritchie, Ella -    <span class="font-medium">Parties and Public Opinion</span
                 > <i>France in the European Union</i> (1998)</a
               >
             </li>
-                      
-            <li class="hover:text-blue-400">
-              <a href="http://www.jstor.org.mu.idm.oclc.org/stable/j.ctt21216gd.8" target="_blank">
-                KAUPPI, NIILO -    <span class="font-medium">France’s European Policy</span
-                > <i>Democracy, social resources and political power in the European Union</i> (2005)</a
-              >
-            </li>
-                  
+                    
             <li class="hover:text-blue-400">
               <a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-5965.1994.tb00485.x" target="_blank">
                 Ladrech, Robert -    <span class="font-medium">Europeanization of Domestic Politics and Institutions: The Case of France</span
                 >  (1994)</a
               >
             </li>
-                  
-            <li class="hover:text-blue-400">
-              <a href="http://www.jstor.org.mu.idm.oclc.org/stable/4407130" target="_blank">
-                Cole, Alistair - &lt;nil&gt;, &lt;nil&gt; -    <span class="font-medium">Europeanisation of French Politics?</span
-                >  (1998)</a
-              >
-            </li>
-                                                                                                                                    
+                                                                                                                              
           </ul>
         </div>
       </div>
@@ -877,14 +747,21 @@
         <div class="pt-6">
                 
           <ul class="pl-4 list-disc">
-                    
+                              
+            <li class="hover:text-blue-400">
+              <a href="https://www-jstor-org.mu.idm.oclc.org/stable/27414554" target="_blank">
+                Mlynarski, Tomasz -    <span class="font-medium">EUROPE FIRST</span
+                >  (2024)</a
+              >
+            </li>
+                      
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1057/978-1-137-55256-3_13" target="_blank">
                 Sallé, Didier - Marchi, Francesco - Bitonti, Alberto - Harris, Phil -    <span class="font-medium">France</span
                 > <i>Lobbying in Europe: Public Affairs and the Lobbying Industry in 28 EU Countries</i> (2017)</a
               >
             </li>
-                                                                        
+                                                          
             <li class="hover:text-blue-400">
               <a href="https://doi.org/10.1057/s41253-022-00203-y" target="_blank">
                 Bora, Salih Isik - Schramm, Lucas -    <span class="font-medium">Toward a more ‘sovereign’ Europe? Domestic, bilateral, and European factors to explain France’s (growing) influence on EU politics, 2017–2022</span
@@ -896,13 +773,6 @@
               <a href="https://doi.org/10.1007/978-3-030-86537-5_10" target="_blank">
                 Lequesne, Christian - Rozenberg, Olivier - Kaeding, Michael - Pollak, Johannes - Schmidt, Paul -    <span class="font-medium">France: Solidarity for Others … and for Itself!</span
                 > <i>European Solidarity in Action and the Future of Europe: Views from the Capitals</i> (2022)</a
-              >
-            </li>
-                  
-            <li class="hover:text-blue-400">
-              <a href="https://www-jstor-org.mu.idm.oclc.org/stable/27414554" target="_blank">
-                MŁYNARSKI, Tomasz -    <span class="font-medium">EUROPE FIRST</span
-                >  (2024)</a
               >
             </li>
                                                                     
@@ -932,7 +802,7 @@
       Media<span
         class="ml-3 inline-block font-sans rounded border-1 border-green-700 text-green-700 px-1 text-xs hover:bg-green-700 hover:text-white"
         ><a href='/methodology/#media' target="_blank"
-          >How did we select?</a
+          >About this selection</a
         ></span
       >
     </h1>
@@ -944,49 +814,13 @@
           
                
         <ul class="space-y-4">
-                 
-          <li class="block">
-            
-            <div class="hover:text-blue-400">
-              <img
-                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
-                src="https://img.lemde.fr/2026/10/16/753/0/5379/2689/644/322/60/0/991d0e1_ftp-1-losgvhq3t0hd-c90a1ab132f846ac902654380bb296a5-0-7aa92c9c1f1a4ce7992f982465db852f.jpg"
-              />
-
-              <span
-                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
-                >Le Monde</span
-              >
-              <a href="https://www.lemonde.fr/international/article/2026/11/04/elargissement-de-l-union-europeenne-la-commission-renonce-a-donner-une-perspective-a-l-ukraine_6806414_3210.html" target="_blank"
-                >Elargissement de l’Union européenne : la Commission renonce à donner une perspective à l’Ukraine (November 4, 2026)</a
-              >: <span class="text-sm">L’exécutif communautaire avance des échéances possibles pour que le Monténégro, l’Albanie et la Moldavie rejoignent l’UE. Sous pression des Etats membres, il a renoncé à en faire de même pour l’Ukraine.</span>
-            </div>
-          </li>
                
           <li class="block">
             
             <div class="hover:text-blue-400">
               <img
                 class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
-                src="https://img.lemde.fr/2026/10/26/0/0/5933/2966/644/322/60/0/7aaccad_ftp-1-l2aigeukgi1l-2026-10-26t002421z-37087756-rc2naoae1sr4-rtrmadp-3-serbia-election.JPG"
-              />
-
-              <span
-                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
-                >Le Monde</span
-              >
-              <a href="https://www.lemonde.fr/international/article/2026/11/04/serbie-malgre-le-changement-de-gouvernement-a-belgrade-le-chemin-vers-l-union-europeenne-reste-escarpe_6806358_3210.html" target="_blank"
-                >Serbie : malgré le changement de gouvernement à Belgrade, le chemin vers l’Union européenne reste escarpé (November 4, 2026)</a
-              >: <span class="text-sm">La Commission européenne a dévoilé, mercredi 4 novembre, son rapport annuel sur les pays candidats à l’entrée dans l’Union. En Serbie, qui est l’un d’eux, la victoire aux dernières élections de la « liste des étudiants » sur Aleksandar Vucic rouvre la perspective d’un rapprochement avec Bruxelles.</span>
-            </div>
-          </li>
-            
-          <li class="block">
-            
-            <div class="hover:text-blue-400">
-              <img
-                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
-                src="https://i.f1g.fr/media/cms/orig/2026/11/04/80b72b11f509d97538e3401f4836a7e08b0a10de4782d3ce41f214864313b8c6.JPG"
+                src="https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/03/f82ea2608b888222a5342b337547ed4d9fe48ed84ad22400772ff7d7440eaecd.jpg"
               />
 
               <span
@@ -994,27 +828,9 @@
                 >Le
                 Figaro</span
               >
-              <a href="https://www.lefigaro.fr/international/midterms-2026-pourquoi-les-democrates-sont-ils-representes-en-bleu-et-les-republicains-en-rouge-20261104" target="_blank"
-                >Midterms 2026 : pourquoi les démocrates sont-ils représentés en bleu et les républicains en rouge ? (November 4, 2026)</a
-              >: <span class="text-sm">Le choix des couleurs pour représenter les partis politiques est souvent source de débat en Europe. Aux États-Unis, le consensus est net, mais ce n’était pas le cas il y a encore quelques dizaines d’années.</span>
-            </div>
-          </li>
-                            
-          <li class="block">
-            
-            <div class="hover:text-blue-400">
-              <img
-                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
-                src="https://img.lemde.fr/2026/10/30/110/0/8256/4128/644/322/60/0/da61012_ftp-1-tii7u4yu6ot1-afp-d4xa43p.jpg"
-              />
-
-              <span
-                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
-                >Le Monde</span
-              >
-              <a href="https://www.lemonde.fr/international/article/2026/11/03/des-syndicats-et-associations-de-sept-pays-europeens-appellent-a-manifester-contre-la-vie-chere-fin-novembre_6805665_3210.html" target="_blank"
-                >Des syndicats et associations de sept pays européens appellent à manifester contre la vie chère fin novembre (November 3, 2026)</a
-              >: <span class="text-sm">Les représentants des organisations françaises, espagnoles, italiennes, britanniques, portugaises, grecques et belges espèrent rassembler « des millions » de personnes dans les rues les 20, 21 et 22 novembre.</span>
+              <a href="https://www.lefigaro.fr/international/nous-ne-voulons-pas-que-la-guerre-se-propage-a-la-baltique-le-president-finlandais-alexander-stubb-raconte-son-recent-echange-avec-vladimir-poutine-20261203" target="_blank"
+                >« Nous ne voulons pas que la guerre se propage à la Baltique » : le président finlandais Alexander Stubb raconte son récent échange avec Vladimir Poutine (December 3, 2026)</a
+              >: <span class="text-sm">ENTRETIEN EXCLUSIF - Le dirigeant finlandais, qui s’est entretenu le 27 octobre dernier avec Vladimir Poutine, refuse d’engager des discussions sur l’architecture de sécurité européenne tant que la guerre en Ukraine se prolongera.</span>
             </div>
           </li>
              
@@ -1023,16 +839,92 @@
             <div class="hover:text-blue-400">
               <img
                 class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
-                src="https://img.lemde.fr/2025/03/05/319/0/5405/2702/644/322/60/0/743d9b4_ftp-import-images-1-yyeaslzbtfz4-2025-03-05t021732z-1161977747-rc2q6dauetw7-rtrmadp-3-usa-trump-congress.JPG"
+                src="https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/03/68df0f0f9e4e76ed98b1f7c28d235eec992bfc8fa9388f48077ecedfb309b0e5.jpg"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le
+                Figaro</span
+              >
+              <a href="https://www.lefigaro.fr/international/navires-vieillissants-cibles-pour-l-ukraine-la-flotte-fantome-russe-sous-surveillance-20261203" target="_blank"
+                >Navires vieillissants, cibles pour l’Ukraine… La «flotte fantôme» russe sous surveillance (December 3, 2026)</a
+              >: <span class="text-sm">DÉCRYPTAGE - La France accueille vendredi une conférence internationale sur la lutte contre la flotte russe. Depuis 2025, une quinzaine de bâtiments ont été visés par des interventions européennes.</span>
+            </div>
+          </li>
+                 
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/03/767cc0eae9e830309ebd9fad14803209ad79a78cf801dd18d37f5cabe0bc8499.jpg"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le
+                Figaro</span
+              >
+              <a href="https://www.lefigaro.fr/international/ici-on-ne-peut-pas-s-en-sortir-au-senegal-la-mer-continue-d-emporter-les-migrants-et-leurs-reves-d-europe-20261203" target="_blank"
+                >« Ici, on ne peut pas s’en sortir » : au Sénégal, la mer continue d’emporter les migrants et leurs rêves d’Europe (December 3, 2026)</a
+              >: <span class="text-sm">REPORTAGE - Le dernier drame, mi-novembre, aurait coûté la vie à cent personnes ou plus encore. Mais ce naufrage ne dissuade pas les candidats au départ vers l’Espagne de remonter dans des pirogues.</span>
+            </div>
+          </li>
+                 
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://i.f1g.fr/media/cms/1883x1060_crop/2026/12/03/071ade1255039af906fb771e036abcad12f98f3456826c69cc8fd69ec9de8377.jpg"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le
+                Figaro</span
+              >
+              <a href="https://www.lefigaro.fr/international/grenade-capitale-europeenne-de-la-culture-2031-la-flamme-de-federico-garcia-lorca-s-est-reveillee-et-nous-sommes-deja-en-pleine-action-20261203" target="_blank"
+                >Grenade capitale européenne de la culture 2031 : «La flamme de Federico García Lorca s’est réveillée et nous sommes déjà en pleine action» (December 3, 2026)</a
+              >: <span class="text-sm">ENTRETIEN - C’est «la belle andalouse» qui vient de remporter les suffrages de la Commission européenne pour le titre qui consacre et promeut son dynamisme culturel. Le Figaro Hors-Série avait rencontré Marifrán Carazo, maire de Grenade, quelques jours avant la sélection.</span>
+            </div>
+          </li>
+              
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/03/aa34ec7641d7359e7b3cfa722fb9727ed0c1853b6c1caf8c48c45731e24ed55c.jpg"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le
+                Figaro</span
+              >
+              <a href="https://www.lefigaro.fr/international/ces-pays-europeens-qui-ont-deja-instaure-le-droit-de-vote-a-16-ans-que-lfi-reclame-aujourd-hui-en-france-20261203" target="_blank"
+                >Droit de vote à 16 ans : ces pays européens qui ont déjà mis en œuvre le projet de LFI (December 3, 2026)</a
+              >: <span class="text-sm">Le débat sur un éventuel abaissement de la majorité électorale resurgit en France à l’occasion du mouvement de contestation de la jeunesse et de la campagne présidentielle.</span>
+            </div>
+          </li>
+                
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://img.lemde.fr/2026/11/26/500/0/6000/3000/644/322/60/0/7e99b05_ftp-1-ylmurw5cao4k-2026-11-26t080603z-883113793-rc2jvoa1brjy-rtrmadp-3-eu-summit.JPG"
               />
 
               <span
                 class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
                 >Le Monde</span
               >
-              <a href="https://www.lemonde.fr/idees/article/2026/11/05/les-europeens-n-ont-rien-a-attendre-de-la-deroute-de-donald-trump-aux-midterms_6806851_3232.html" target="_blank"
-                >Les Européens n’ont rien à attendre de la déroute de Donald Trump aux midterms (November 5, 2026)</a
-              >: <span class="text-sm">Malgré sa défaite aux élections de mi-mandat, le président américain dispose encore de deux ans pour achever d’imprimer sa marque sur les orientations diplomatiques des Etats-Unis. Et Washington devrait continuer de privilégier ses intérêts nationaux aux dépens de tous les autres.</span>
+              <a href="https://www.lemonde.fr/idees/article/2026/12/03/pour-aider-l-ukraine-il-faut-mettre-a-contribution-les-210-milliards-d-euros-d-avoirs-russes-geles-au-fil-des-sanctions-prises-par-l-ue_6817874_3232.html" target="_blank"
+                >« Pour aider l’Ukraine, il faut mettre à contribution les 210 milliards d’euros d’avoirs russes gelés au fil des sanctions prises par l’UE » (December 3, 2026)</a
+              >: <span class="text-sm">L’affichage d’une aide de long terme à Kiev ouvrirait plus sûrement la voie à un règlement négocié avec la Russie de Vladimir Poutine, et le moyen d’y parvenir est que l’Union européenne devienne dépositaire des sommes gelées depuis le début du conflit, explique Alain Frachon, chroniqueur au « Monde ».</span>
             </div>
           </li>
             
@@ -1041,19 +933,73 @@
             <div class="hover:text-blue-400">
               <img
                 class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
-                src="https://img.lemde.fr/2026/11/05/500/0/6000/3000/644/322/60/0/122c55e_upload-1-wfnnenxqgf1u-2023-07-30t202104z-737710034-rc2sd2a5pi79-rtrmadp-3-ireland-air-show.JPG"
+                src="https://img.lemde.fr/2026/12/02/497/0/7192/3596/644/322/60/0/23484e2_upload-1-xmewu16johof-2026-10-06t094336z-1005088043-rc2lxnar9wpg-rtrmadp-3-germany-election-saxony-anhalt.JPG"
               />
 
               <span
                 class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
                 >Le Monde</span
               >
-              <a href="https://www.lemonde.fr/international/article/2026/11/05/alertes-a-la-bombe-un-a320-reliant-dublin-a-rome-s-est-pose-en-securite-a-evreux-des-incidents-similaires-se-succedent-en-europe_6806848_3210.html" target="_blank"
-                >Un A320 reliant Dublin à Rome s’est « posé en sécurité » à Evreux après une alerte à la bombe, des incidents similaires se succèdent en Europe (November 5, 2026)</a
-              >: <span class="text-sm">Deux alertes à la bombe ont visé jeudi deux autres vols différents, le premier de Finnair reliant Helsinki à Rome et le second de Wizz Air reliant Milan à Varsovie, et dérouté sur Vienne, a annoncé l’agence de presse italienne Ansa.</span>
+              <a href="https://www.lemonde.fr/international/article/2026/12/03/ulrich-siegmund-parade-a-bruxelles-sans-attendre-d-avoir-ete-elu-le-premier-ministre-president-d-extreme-droite-d-un-land-allemand_6817870_3210.html" target="_blank"
+                >Ulrich Siegmund, figure de l’AfD, s’affiche à Bruxelles avant son élection probable à la tête du gouvernement régional de Saxe-Anhalt, en Allemagne (December 3, 2026)</a
+              >: <span class="text-sm">Deux jours après la publication d’une enquête par le gendarme européen des partis politiques, dénonçant les propos racistes de mouvements affiliés au même groupe que l’AfD au Parlement européen, le vainqueur des élections de Saxe-Anhalt est venu voir des parlementaires et des investisseurs en Belgique.</span>
             </div>
           </li>
-                   
+             
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://img.lemde.fr/2026/11/09/333/0/4000/2000/644/322/60/0/f2e21b7_ftp-1-ozqtpxt6iejq-2026-11-09t094156z-184369278-rc29koa7qv4l-rtrmadp-3-ai-energy.JPG"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le Monde</span
+              >
+              <a href="https://www.lemonde.fr/pixels/article/2026/12/03/publicites-frauduleuses-sur-facebook-et-instagram-la-commission-europeenne-denonce-une-moderation-insuffisante-de-meta_6817862_4408996.html" target="_blank"
+                >Publicités frauduleuses sur Facebook et Instagram : la Commission européenne dénonce une modération insuffisante de Meta (December 3, 2026)</a
+              >: <span class="text-sm">Le groupe américain est régulièrement accusé de ne pas agir efficacement contre les millions de publicités trompeuses diffusées sur ses plateformes, parmi lesquelles figurent des arnaques financières.</span>
+            </div>
+          </li>
+                
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://img.lemde.fr/2026/11/30/488/0/7275/3637/644/322/60/0/943a319_ftp-1-qy3z4acslamc-2026-11-30t130823z-241029891-rc2byoadv9ra-rtrmadp-3-russia-dailylife.JPG"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le Monde</span
+              >
+              <a href="https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-les-convocations-de-diplomates-s-enchainent-a-moscou-suite-a-la-diffusion-d-un-enregistrement-qualifie-de-faux-par-paris-et-londres_6816226_3210.html" target="_blank"
+                >EN DIRECT, guerre en Ukraine : la Russie répète qu’elle « ne doute pas de la véracité » de la prétendue conversation Macron-Burnham, un document discrédité par des spécialistes de la désinformation (December 4, 2026)</a
+              >: <span class="text-sm">« On ne voit pas comment négocier avec les Européens », a ajouté le porte-parole du Kremlin, selon l’agence TASS, en évoquant ce document, pourtant dénoncé comme un « faux grossier » par la France, le Royaume-Uni et l’ensemble des spécialistes de la désinformation. Moscou a convoqué les ambassadeurs des deux pays à ce sujet.</span>
+            </div>
+          </li>
+               
+          <li class="block">
+            
+            <div class="hover:text-blue-400">
+              <img
+                class="float-left mr-4 h-20 w-20 shrink-0 rounded-sm object-cover"
+                src="https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/a538f3e_upload-1-2v8anjtnomgi-frame-784.jpg"
+              />
+
+              <span
+                class="inline-block rounded bg-gray-700 px-1 text-xs text-white uppercase"
+                >Le Monde</span
+              >
+              <a href="https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html" target="_blank"
+                >Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi » (December 4, 2026)</a
+              >: <span class="text-sm">Pour préserver sa prospérité et sa souveraineté, l’Europe doit changer de méthode en matière de politique industrielle en donnant la priorité aux innovations de rupture et en soumettant les autres formes de soutien public à des règles de gouvernance plus exigeantes, plaident les deux économistes, dans une tribune au « Monde ».</span>
+            </div>
+          </li>
+            
         </ul>
       </div>
     </div>
@@ -1106,8 +1052,16 @@
 
       
       const tabId = event.currentTarget.id;
+      const badge = document.getElementById("badge-selection");
       const tabDiv = document.getElementById(`tabdiv-${tabId}`);
       tabDiv.classList.remove("hidden");
+      if (tabId === "2") {
+        badge.classList.remove("hidden");
+        badge.classList.add("inline-block");
+      } else {
+        badge.classList.remove("inline-block");
+        badge.classList.add("hidden");      
+      }
     });
   });
 
@@ -1191,6 +1145,10 @@
 </main>
     <footer>
 <div class="bg-blue-950">
+  <div id="footer" class="mx-auto max-w-5xl px-4 pt-6 pb-6 text-sm text-white text-center">
+    This resource is a work in progress. If you spot an error, know of a resource we should include,
+    or would like to discuss the research, <span class="underline"><a href="mailto:j.adriaensen@maastrichtuniversity.nl">contact us</a></span>.
+  </div>
   <div id="footer" class="mx-auto max-w-5xl px-4 pt-6 pb-6">
     
     <img
@@ -1226,6 +1184,7 @@
       >.
     </div>
   </div>
-</div></footer>
+</div>
+</footer>
   </body>
 </html>
