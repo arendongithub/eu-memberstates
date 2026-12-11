@@ -4,7 +4,7 @@ date = 2026-09-01T09:00:00-07:00
 draft = false
 type = 'countries'
 layout = 'country-3'
-slug = 'FRA'
+data_slug = 'FRA'
 readings_zotero_url = 'https://api.zotero.org/groups/5275576/collections/PYF6KLNM/items/top?key=4VZQylYN3cvHstKvuUxBXCJL&format=json'
 lst_curiosities = [
     "Fourteen African countries continue to use the CFA franc, a currency created during French colonial rule and still pegged to the euro with a guarantee from the French Treasury.",

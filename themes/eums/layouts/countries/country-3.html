@@ -1,6 +1,6 @@
 {{ define "main" }}
 
-{{ $countryCode := .Params.slug }}
+{{ $countryCode := .Params.data_slug }}
 {{ $readings_zotero_url := .Params.readings_zotero_url }}
 {{ $weekday := time.Now.Weekday | int }}
 
