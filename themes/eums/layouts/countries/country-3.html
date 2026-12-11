@@ -1,5 +1,9 @@
 {{ define "main" }}
 
+{{ $countryCode := .Params.slug }}
+{{ $readings_zotero_url := .Params.readings_zotero_url }}
+{{ $weekday := time.Now.Weekday | int }}
+
 <!--SECTION - Country Quote-->
 <div class="mx-auto mt-12 max-w-5xl px-6" onload="pickCuriosity()">
   <div class="mb-12">
@@ -102,52 +106,16 @@
       id="contentdiv-11"
       class="pt-6 contentdiv overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
     >
+      {{ $links := resources.Get "data/20261201-links-web.json" | transform.Unmarshal }}
+      {{ $institutions := index $links.Institutions $countryCode }}
       <ul
         class="ml-4 list-outside list-disc text-slate-500 border-l-4 border-blue-400 pl-6"
       >
+        {{ range $label, $url := $institutions }}
         <li class="hover:text-blue-400">
-          <a
-            href="https://ue.diplomatie.gouv.fr/representation-permanente-de-la-france-aupres-de-lunion-europeenne"
-            target="_blank"
-            >Federal Council</a
-          >
+          <a href="{{ $url }}" target="_blank">{{ $label }}</a>
         </li>
-        <li class="hover:text-blue-400">
-          <a href="https://www.diplomatie.gouv.fr/en" target="_blank"
-            >Ministry</a
-          >
-        </li>
-        <li class="hover:text-blue-400">
-          <a
-            href="https://www.assemblee-nationale.fr/dyn/europe-et-international"
-            target="_blank"
-            >National parliament – EU committee(s) </a
-          ><br />
-          <span class="text-sm"
-            ><svg
-              xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke-width="1.5"
-              stroke="currentColor"
-              class="size-6 inline"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                d="m11.25 11.25.041-.02a.75.75 0 0 1 1.063.852l-.708 2.836a.75.75 0 0 0 1.063.853l.041-.021M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9-3.75h.008v.008H12V8.25Z"
-              />
-            </svg>
-            Committee responsible scrutinizing EU affairs</span
-          >
-        </li>
-        <li class="hover:text-blue-400">
-          <a
-            href="https://onu.delegfrance.org/-France-at-the-United-Nations-"
-            target="_blank"
-            >PermRep</a
-          >
-        </li>
+        {{ end }}
       </ul>
     </div>
     <button
@@ -178,42 +146,16 @@
       id="contentdiv-12"
       class="pt-6 contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
     >
+      {{ $links := resources.Get "data/20261201-links-web.json" | transform.Unmarshal }}
+      {{ $academics := index $links.Academics $countryCode }}
       <ul
         class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
       >
+        {{ range $label, $url := $academics }}
         <li class="hover:text-blue-400">
-          <a
-            href="https://www.sciencespo.fr/cevipof/fr/annuaire/costa-olivier/"
-            target="_blank"
-            >Dr. Olivier Costa – Sciences Po / CNRS</a
-          >
+          <a href="{{ $url }}" target="_blank">{{ $label }}</a>
         </li>
-        <li class="hover:text-blue-400">
-          <a
-            href="https://www.sciencespo-aix.fr/en/teachers/dorota-dakowska/"
-            target="_blank"
-            >Prof. Dr. Dorota Dakowska – Sciences Po Aix</a
-          >
-        </li>
-        <li class="hover:text-blue-400">
-          <a
-            href="https://www.sciencespo.fr/ceri/fr/annuaire/lequesne-christian/"
-            target="_blank"
-            >Prof. Dr. Christian Lequesne – Sciences Po</a
-          >
-        </li>
-        <li class="hover:text-blue-400">
-          <a href="https://espol.school/en/team/pierre-haroche/" target="_blank"
-            >Assoc. Prof. Dr. Pierre Haroche – Université catholique de Lille</a
-          >
-        </li>
-        <li class="hover:text-blue-400">
-          <a
-            href="https://www.sciencespo-lyon.fr/personnel/cecile-robert/"
-            target="_blank"
-            >Prof. Dr. Cécile Robert – Sciences Po Lyon</a
-          >
-        </li>
+        {{ end }}
       </ul>
     </div>
     <button
@@ -243,16 +185,16 @@
       id="contentdiv-13"
       class="pt-6 contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
     >
+      {{ $links := resources.Get "data/20261201-links-web.json" | transform.Unmarshal }}
+      {{ $learningAboutEU := index $links "Learning about EU" $countryCode }}
       <ul
         class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
       >
+        {{ range $label, $url := $learningAboutEU }}
         <li class="hover:text-blue-400">
-          <a
-            href="https://france.representation.ec.europa.eu/points-de-contact-en-france_fr"
-            target="_blank"
-            >National Europedirect office </a
-          >
+          <a href="{{ $url }}" target="_blank">{{ $label }}</a>
         </li>
+        {{ end }}
       </ul>
     </div>
     <button
@@ -282,26 +224,16 @@
       id="contentdiv-14"
       class="pt-6 contentdiv max-h-0 overflow-hidden transition-all duration-300 ease-in-out md:col-start-2 md:row-start-1"
     >
+      {{ $links := resources.Get "data/20261201-links-web.json" | transform.Unmarshal }}
+      {{ $thinkTanks := index $links "Think Tanks" $countryCode }}
       <ul
         class="ml-4 list-outside list-disc pl-6 border-blue-400 border-l-4 text-slate-500"
       >
+        {{ range $label, $url := $thinkTanks }}
         <li class="hover:text-blue-400">
-          <a href="https://www.ifri.org/fr" target="_blank">Think Tank</a>
+          <a href="{{ $url }}" target="_blank">{{ $label }}</a>
         </li>
-        <li class="hover:text-blue-400">
-          <a href="https://www.frstrategie.org/" target="_blank">Think Tank</a>
-        </li>
-        <li class="hover:text-blue-400">
-          <a href="https://www.institutmontaigne.org/en" target="_blank"
-            >Think Tank</a
-          >
-        </li>
-        <li class="hover:text-blue-400">
-          <a href="https://www.ofce.fr/" target="_blank">Think Tank</a>
-        </li>
-        <li class="hover:text-blue-400">
-          <a href="https://cae-eco.fr/" target="_blank">Think Tank</a>
-        </li>
+        {{ end }}
       </ul>
     </div>
   </div>
@@ -379,7 +311,7 @@
       <div id="core-readings">
         <div class="pt-6">
           {{ $tag := "*"}} {{ $data := dict }} {{ $url :=
-          "https://api.zotero.org/groups/5275576/collections/PYF6KLNM/items/top?key=4VZQylYN3cvHstKvuUxBXCJL&format=json"
+          $readings_zotero_url
           }}{{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf
           "%s" . }} {{ else with .Value }} {{ $data = .Content |
           transform.Unmarshal }} {{ end }} {{ end }}
@@ -462,7 +394,7 @@
       <div id="national-coordination">
         <div class="pt-6">
           {{ $tag := "National coordination"}} {{ $data := dict }} {{ $url :=
-          "https://api.zotero.org/groups/5275576/collections/PYF6KLNM/items/top?key=4VZQylYN3cvHstKvuUxBXCJL&format=json"
+          $readings_zotero_url
           }}{{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf
           "%s" . }} {{ else with .Value }} {{ $data = .Content |
           transform.Unmarshal }} {{ end }} {{ end }}
@@ -545,7 +477,7 @@
       <div id="national-institutions">
         <div class="pt-6">
           {{ $tag := "National Institutions"}} {{ $data := dict }} {{ $url :=
-          "https://api.zotero.org/groups/5275576/collections/PYF6KLNM/items/top?key=4VZQylYN3cvHstKvuUxBXCJL&format=json"
+          $readings_zotero_url
           }}{{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf
           "%s" . }} {{ else with .Value }} {{ $data = .Content |
           transform.Unmarshal }} {{ end }} {{ end }}
@@ -628,7 +560,7 @@
       <div id="european-institutions">
         <div class="pt-6">
           {{ $tag := "European institutions"}} {{ $data := dict }} {{ $url :=
-          "https://api.zotero.org/groups/5275576/collections/PYF6KLNM/items/top?key=4VZQylYN3cvHstKvuUxBXCJL&format=json"
+          $readings_zotero_url
           }}{{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf
           "%s" . }} {{ else with .Value }} {{ $data = .Content |
           transform.Unmarshal }} {{ end }} {{ end }}
@@ -669,11 +601,11 @@
         <!--{{ $rss := dict }}{{ $rss1 := dict }}{{ $rss2 := dict }}{{ range
         resources.Match "rss/*.xml" }}{{ $rss := readFile . }}{{ end }}
         -->
-        {{ $url := "https://www.lefigaro.fr/rss/figaro_international.xml?v=1" }}
+        {{ $url := "https://www.lefigaro.fr/rss/figaro_international.xml?v=$weekday" }}
         {{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf "%s"
         . }} {{ else with .Value }} {{ $rss1 = .Content | transform.Unmarshal }}
         {{ else }} {{ errorf "Unable to get remote resource %q" $url }} {{ end
-        }} {{ end }}{{ $url := "https://www.lemonde.fr/europe/rss_full.xml?v=1"
+        }} {{ end }}{{ $url := "https://www.lemonde.fr/europe/rss_full.xml?v=$weekday"
         }} {{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf
         "%s" . }} {{ else with .Value }} {{ $rss2 = .Content |
         transform.Unmarshal }} {{ else }}
