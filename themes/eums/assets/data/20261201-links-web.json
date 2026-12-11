@@ -1,0 +1,625 @@
+{
+  "Institutions": {
+    "AUT": {
+      "Lower House": "https://www.parlament.gv.at/en/eu-international/european-union/index.html",
+      "National coordination": "https://www.bmeia.gv.at/en/",
+      "Permanent Representation": "https://www.bmeia.gv.at/en/oev-bruessel",
+      "Upper House": "https://www.parlament.gv.at/en/explore/members-and-entities/the-federal-council"
+    },
+    "BEL": {
+      "Lower House": "https://www.senate.be/english/fedadv_en.html",
+      "National coordination": "https://diplomatie.belgium.be/en",
+      "Permanent Representation": "https://europeanunion.diplomatie.belgium.be/en",
+      "Upper House": "https://www.senate.be/"
+    },
+    "BUL": {
+      "Lower House": "https://www.parliament.bg/en",
+      "National coordination": "https://www.mfa.bg/en/",
+      "Permanent Representation": "https://www.mfa.bg/en/embassies/belgiumpp"
+    },
+    "CYP": {
+      "Lower House": "https://www.parliament.cy/en/general-information/composition/parliamentary-committees-/%CE%BA%CE%BF%CE%B9%CE%BD%CE%BF%CE%B2%CE%BF%CF%85%CE%BB%CE%B5%CF%85%CF%84%CE%B9%CE%BA%CE%AE-%CE%B5%CF%80%CE%B9%CF%84%CF%81%CE%BF%CF%80%CE%AE-%CE%B5%CE%BE%CF%89%CF%84%CE%B5%CF%81%CE%B9%CE%BA%CF%8E%CE%BD-%CE%BA%CE%B1%CE%B9-%CE%B5%CF%85%CF%81%CF%89%CF%80%CE%B1%CF%8A%CE%BA%CF%8E%CE%BD-%CF%85%CF%80%CE%BF%CE%B8%CE%AD%CF%83%CE%B5%CF%89%CE%BD",
+      "National coordination": "https://www.gov.cy/mfa/en/",
+      "Permanent Representation": "https://www.gov.cy/mfa-permrepeu/"
+    },
+    "CZE": {
+      "Lower House": "https://vlada.gov.cz/en/evropske-zalezitosti/evropske-politiky/vybor-pro-eu/committee-for-the-eu-78990/",
+      "National coordination": "https://mzv.gov.cz/jnp/en/index.html",
+      "Permanent Representation": "https://mzv.gov.cz/representation_brussels/en/index.html",
+      "Upper House": "https://www.senat.cz/organy/index.php?lng=en&ke_dni=22.08.2026&O=15&par_2=536"
+    },
+    "DNK": {
+      "Lower House": "https://www.thedanishparliament.dk/en/committees/committees/euu",
+      "National coordination": "https://um.dk/en/",
+      "Permanent Representation": "https://um.dk/eu/en/"
+    },
+    "ESP": {
+      "Lower House": "https://www.congreso.es/",
+      "National coordination": "https://www.exteriores.gob.es/",
+      "Permanent Representation": "https://www.exteriores.gob.es/RepresentacionesPermanentes/ue",
+      "Upper House": "https://www.senado.es/web/index.html"
+    },
+    "EST": {
+      "Lower House": "https://www.riigikogu.ee/en/parliament-of-estonia/committees/european-union-affairs-committee/",
+      "National coordination": "https://vm.ee/en/estonia-european-union",
+      "Permanent Representation": "https://eu.mfa.ee/"
+    },
+    "FIN": {
+      "Lower House": "https://www.eduskunta.fi/en/members-and-parliamentary-bodies/committees/grand-committee-parliaments-eu-committee",
+      "National coordination": "https://um.fi/frontpage",
+      "Permanent Representation": "https://finlandabroad.fi/web/eu/permanent-representation-brussels"
+    },
+    "FRA": {
+      "Lower House": "https://www.assemblee-nationale.fr/dyn/europe-et-international",
+      "National coordination": "https://www.diplomatie.gouv.fr/en",
+      "Permanent Representation": "https://onu.delegfrance.org/-France-at-the-United-Nations-",
+      "Upper House": "https://ue.diplomatie.gouv.fr/representation-permanente-de-la-france-aupres-de-lunion-europeenne"
+    },
+    "GER": {
+      "Lower House": "https://www.bundestag.de/en/committees/a21",
+      "National coordination": "https://www.auswaertiges-amt.de/en/aussenpolitik/europe",
+      "Permanent Representation": "https://bruessel-eu.diplo.de/eu-en",
+      "Upper House": "https://www.bundesrat.de/EN/organisation-en/ausschuesse-en/eu-en/eu-en-node.html"
+    },
+    "GRC": {
+      "Lower House": "https://www.hellenicparliament.gr/en/Diethneis-Drastiriotites/Evropaiki-Enosi/Epitropi-Evropaikon-Ypotheseon/",
+      "National coordination": "https://www.mfa.gr/en/",
+      "Permanent Representation": "https://www.mfa.gr/brussels/en/permanent-representation-eu/sections/permanent-representation-of-greece-to-the-european-union.html"
+    },
+    "HRV": {
+      "Lower House": "https://www.sabor.hr/en/european-affairs",
+      "National coordination": "https://mvep.gov.hr/en",
+      "Permanent Representation": "https://mvep.gov.hr/eu/en"
+    },
+    "HUN": {
+      "Lower House": "https://www.parlament.hu/web/house-of-the-national-assembly/parliamentary-control-over-the-government-in-eu-affairs",
+      "National coordination": "https://2015-2019.kormany.hu/en/ministry-of-foreign-affairs-and-trade",
+      "Permanent Representation": "https://eu-brusszel.mfa.gov.hu/en"
+    },
+    "IRL": {
+      "Lower House": "https://www.oireachtas.ie/en/committees/34/european-union-affairs/",
+      "National coordination": "https://www.ireland.ie/en/",
+      "Permanent Representation": "https://www.ireland.ie/en/eu/brussels/",
+      "Upper House": "https://www.oireachtas.ie/en/visit-and-learn/how-parliament-works/role-of-the-oireachtas/seanad-eireann/"
+    },
+    "ITA": {
+      "Lower House": "https://www.camera.it/leg19/99?shadow_organo_parlamentare=3514&id_tipografico=14",
+      "National coordination": "https://www.politicheeuropee.gov.it/",
+      "Permanent Representation": "https://italiaue.esteri.it/it/",
+      "Upper House": "https://www.senato.it/en/european-and-international-affairs"
+    },
+    "LTH": {
+      "Lower House": "https://www.lrs.lt/sip/portal.show?p_r=35664&p_k=2",
+      "National coordination": "https://www.urm.lt/en",
+      "Permanent Representation": "https://eu.mfa.lt/en"
+    },
+    "LTV": {
+      "Lower House": "https://www.saeima.lv/",
+      "National coordination": "https://www.mfa.gov.lv/en",
+      "Permanent Representation": "https://www2.mfa.gov.lv/en/brussels"
+    },
+    "LUX": {
+      "Lower House": "https://www.chd.lu/en/commission/742",
+      "National coordination": "https://mae.gouvernement.lu/fr.html",
+      "Permanent Representation": "https://bruxelles-rpue.mae.lu/en/ambassades.html"
+    },
+    "MLT": {
+      "Lower House": "https://parlament.mt/en/15th-leg/foreign-and-european-affairs-committee/",
+      "National coordination": "https://mae.gouvernement.lu/fr.html",
+      "Permanent Representation": "https://missions.foreign.gov.mt/permanent-representations/european-union/"
+    },
+    "NED": {
+      "Lower House": "https://www.houseofrepresentatives.nl/members_of_parliament/committees/eu",
+      "National coordination": "https://www.government.nl/ministries/ministry-of-foreign-affairs",
+      "Permanent Representation": "https://www.netherlandsandyou.nl/web/pr-eu-brussels",
+      "Upper House": "https://www.eerstekamer.nl/eu/begrip/english_3"
+    },
+    "POL": {
+      "Lower House": "https://www.sejm.gov.pl/sejm10.nsf/agent.xsp?symbol=KOMISJAST&NrKadencji=10&KodKom=SUE",
+      "National coordination": "https://www.gov.pl/web/diplomacy/committee-for-european-affairs",
+      "Permanent Representation": "https://www.gov.pl/web/eu",
+      "Upper House": "https://www.senat.gov.pl/en/senators/komisje-senackie/komisja,254,the-european-union-affairs-committee.html"
+    },
+    "PRT": {
+      "Lower House": "https://www.parlamento.pt/sites/EN/Committees/Paginas/CAE.aspx",
+      "National coordination": "https://portaldiplomatico.mne.gov.pt/politica-externa/assuntos-europeus",
+      "Permanent Representation": "https://ue.missaoportugal.mne.gov.pt/en/"
+    },
+    "ROU": {
+      "Lower House": "https://www.cdep.ro/ords/pls/parlam/structura2015.co?leg=2024&idl=2&idc=33",
+      "National coordination": "https://mae.ro/en",
+      "Permanent Representation": "https://ue.mae.ro/",
+      "Upper House": "https://www.senat.ro/default.aspx"
+    },
+    "SVK": {
+      "National coordination": "https://www.mzv.sk/web/en",
+      "Permanent Representation": "https://www.mzv.sk/web/szbrusel"
+    },
+    "SVN": {
+      "Lower House": "https://www.dz-rs.si/wps/portal/en/Home/pos/WorkingBodies/izbranDT/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8zinfyCTD293Q0N_IMNLAwC_SxcjdwDAg3cXUz1w1EVuHs5mRgEGvv7OgWZBxl6GJnqRxGj3wAHcDQgTj8eBVH4jS_IDQ0NdVRUBAA6yZEK/dz/d5/L2dBISEvZ0FBIS9nQSEh/?idSubjekt=DT032",
+      "National coordination": "https://www.gov.si/en/state-authorities/ministries/ministry-of-foreign-and-european-affairs/",
+      "Permanent Representation": "http://www.brussels.representation.si/",
+      "Upper House": "https://ds-rs.si/en/current-mandate/commission-international-relations-european-affairs"
+    },
+    "SWE": {
+      "Lower House": "https://www.riksdagen.se/en/how-the-riksdag-works/committees/committee-on-eu-affairs/",
+      "National coordination": "https://www.government.se/government-of-sweden/prime-ministers-office/",
+      "Permanent Representation": "https://www.swedenabroad.se/en/embassies/european-union/"
+    }
+  },
+  "Academics": {
+    "AUT": {
+      "Assoc. Prof. Dr. Eric Miklin – University of Salzburg": "https://uni-salzburg.elsevierpure.com/en/persons/eric-miklin-4/",
+      "Dr. Doris Wydra – University of Salzburg": "https://uni-salzburg.elsevierpure.com/en/persons/doris-wydra-4/",
+      "Prof. Dr. Amandine Crespy – Université libre de Bruxelles": "https://cevipol.phisoc.ulb.be/en/academics/professors/amandine-crespy",
+      "Prof. Dr. Ferdi De Ville – Ghent University": "https://www.ugent.be/ps/politiekewetenschappen/gies/en/team/professors/ferdi-deville",
+      "Prof. Dr. Florian Bieber – University of Graz": "https://suedosteuropa.uni-graz.at/en/center-for-southeast-european-studies/about-the-centre/management-and-employees/",
+      "Prof. Dr. Gerda Falkner – University of Vienna": "https://eif.univie.ac.at/falkner/",
+      "Prof. Dr. Hendrik Vos – Ghent University": "https://research.ugent.be/web/person/hendrik-vos-0/en",
+      "Prof. Dr. Nathalie Brack – Université libre de Bruxelles": "https://cevipol.phisoc.ulb.be/en/academics/professors/nathalie-brack",
+      "Prof. Dr. Steven Van Hecke – KU Leuven": "https://www.kuleuven.be/wieiswie/nl/person/00026593",
+      "Univ.-Prof. Dr. Walter Obwexer – University of Innsbruck": "https://www.uibk.ac.at/europarecht/institut/mitglieder/walter-obwexer/index.html.en"
+    },
+    "BUL": {
+      "Assoc. Prof. Dr. Daniel Smilov – Sofia University": "https://politologia.bg/?page_id=488",
+      "Assoc. Prof. Dr. Milen Lyubenov – Sofia University": "https://politologia.bg/?page_id=525",
+      "Assoc. Prof. Dr. Petar Cholakov – Bulgarian Academy of Sciences": "https://ips-bas.org/en/staf/petar-georgiev-cholakov/",
+      "Prof. Dr. Antony Todorov – New Bulgarian University": "https://politicalscience.nbu.bg/bg/teachers/prof-d-n-antonij-todorov-178",
+      "Prof. Dr. Ingrid Shikova – Sofia University": "https://phls.uni-sofia.bg/akademichen-sastav/prepodavateli/prepodavateli-evropeistika/"
+    },
+    "CYP": {
+      "Assoc. Prof. Dr. Alexandros Tsadiras – Open University of Cyprus": "https://www.ouc.ac.cy/index.php/en/profiles/alexandros-tsadiras",
+      "Assoc. Prof. Dr. Vasiliki Triga – Cyprus University of Technology": "https://www.cut.ac.cy/faculties/comm/cis/staff/vasiliki.triga/",
+      "Prof. Dr. Andreas Theophanous – University of Nicosia": "https://www.unic.ac.cy/cceia/andreas-theophanous/",
+      "Prof. Dr. Hubert Faustmann – University of Nicosia": "https://www.unic.ac.cy/faustmann-hubert/"
+    },
+    "CZE": {
+      "Assoc. Prof. Dr. Monika Brusenbauch Meislová – Masaryk University": "https://www.muni.cz/en/people/110589-monika-brusenbauch-meislova",
+      "Assoc. Prof. Dr. Petr Kaniok – Masaryk University": "https://www.muni.cz/lide/12188-petr-kaniok",
+      "Dr. Mats Braun – Institute of International Relations Prague": "https://www.iir.cz/en/mats-braun",
+      "Prof. Dr. Ivo Šlosarčík – Charles University": "https://ims.fsv.cuni.cz/contacts/people/86184274",
+      "Prof. Dr. Tomáš Weiss – Charles University": "https://ims.fsv.cuni.cz/en/contacts/institute-members/21695614"
+    },
+    "DNK": {
+      "Assoc. Prof. Dr. Rasmus Brun Pedersen – Aarhus University": "https://pure.au.dk/portal/en/persons/brun@ps.au.dk/",
+      "Prof. Dr. Derek Beach – Aarhus University": "https://pure.au.dk/portal/en/persons/derek@ps.au.dk/",
+      "Prof. Dr. Marlene Wind – University of Copenhagen": "https://researchprofiles.ku.dk/en/persons/marlene-wind/",
+      "Prof. Dr. Peter Nedergaard – University of Copenhagen": "https://researchprofiles.ku.dk/en/persons/peter-nedergaard/",
+      "Prof. Dr. Sara Hagemann – University of Copenhagen": "https://researchprofiles.ku.dk/en/persons/sara-hagemann/"
+    },
+    "ESP": {
+      "Prof. Dr. Carlos Closa – Spanish National Research Council (CSIC)": "https://ipp.csic.es/en/personal/carlos-juan-closa-montero",
+      "Prof. Dr. José Ignacio Torreblanca – UNED, Madrid": "https://www.uned.es/universidad/docentes/en/politicas-sociologia/jose-ignacio-torreblanca-paya.html"
+    },
+    "EST": {
+      "Assoc. Prof. Dr. Stefano Braghiroli – University of Tartu": "https://ut.ee/en/employee/stefano-braghiroli",
+      "Assoc. Prof. Dr. Tõnis Saarts – Tallinn University": "https://www.tlu.ee/en/node/106444",
+      "Dr. Liisa Talving – University of Tartu": "https://ut.ee/en/employee/liisa-talving",
+      "Maili Vilson – University of Tartu": "https://ut.ee/en/employee/maili-vilson",
+      "Prof. Dr. Piret Ehin – University of Tartu": "https://ut.ee/en/employee/piret-ehin"
+    },
+    "FIN": {
+      "Dr. Anna Elomäki – Tampere University": "https://researchportal.tuni.fi/en/persons/anna-elomäki",
+      "Dr. Johanna Rainio-Niemi – University of Helsinki": "https://researchportal.helsinki.fi/en/persons/johanna-rainio-niemi/",
+      "Prof. Dr. Hanna Ojanen – Tampere University": "https://researchportal.tuni.fi/en/persons/hanna-ojanen",
+      "Prof. Dr. Henri Vogt – University of Turku": "https://www.utu.fi/en/people/henri-vogt",
+      "Prof. Dr. Tapio Raunio – Tampere University": "https://researchportal.tuni.fi/fi/persons/tapio-raunio/"
+    },
+    "FRA": {
+      "Assoc. Prof. Dr. Pierre Haroche – Université catholique de Lille": "https://espol.school/en/team/pierre-haroche/",
+      "Dr. Olivier Costa – Sciences Po / CNRS": "https://www.sciencespo.fr/cevipof/fr/annuaire/costa-olivier/",
+      "Prof. Dr. Cécile Robert – Sciences Po Lyon": "https://www.sciencespo-lyon.fr/personnel/cecile-robert/",
+      "Prof. Dr. Christian Lequesne – Sciences Po": "https://www.sciencespo.fr/ceri/fr/annuaire/lequesne-christian/",
+      "Prof. Dr. Dorota Dakowska – Sciences Po Aix": "https://www.sciencespo-aix.fr/en/teachers/dorota-dakowska/"
+    },
+    "GER": {
+      "Julian Plottka – Institut für Europäische Politik (IEP), Berlin": "https://iep-berlin.de/en/about/team/julian-plottka/",
+      "PD Dr. Martin Gross – LMU Munich": "https://www.gsi.uni-muenchen.de/personen/wiss_mitarbeiter/gross_martin/index.html",
+      "Prof. Dr. Astrid Lorenz – Leipzig University": "https://www.uni-leipzig.de/personenprofil/mitarbeiter/prof-dr-astrid-lorenz",
+      "Prof. Dr. Julia Schulte-Cloos – Philipps-Universität Marburg": "https://www.uni-marburg.de/de/fb03/politikwissenschaft/fachgebiete/demokratieforschung-politische-system-deutschlands-im-oecd-vergleich/prof-dr-julia-schulte-cloos",
+      "Prof. Dr. Tanja A. Börzel – Freie Universität Berlin": "https://www.polsoz.fu-berlin.de/polwiss/forschung/international/europa/team/Boerzel/index.html"
+    },
+    "GRC": {
+      "Assoc. Prof. Dr. Filippa Chatzistavrou – National and Kapodistrian University of Athens": "https://en.pspa.uoa.gr/academic_staff/section_of_international_and_european_studies/filippa_chatzistavrou",
+      "Dr. Dimitris Katsikas – National and Kapodistrian University of Athens": "https://www.pspa.uoa.gr/anthropino_dynamiko/didaktiko_kai_ereynitiko_prosopiko/tomeas_diethnon_kai_eyropaikon_spoydon/dimitrios_katsikas",
+      "Prof. Dr. Emmanuella Doussis – National and Kapodistrian University of Athens": "http://scholar.uoa.gr/edoussis/home",
+      "Prof. Dr. Loukas Tsoukalis – National and Kapodistrian University of Athens": "https://www.pspa.uoa.gr/anthropino_dynamiko/omotimoi_kathigites_kai_afypiretisantes_didaskontes/loykas_tsoykalis",
+      "Prof. Dr. Spyros Blavoukos – Athens University of Economics and Business": "https://www.aueb.gr/el/faculty_page/Μπλαβουκος-Σπυριδων"
+    },
+    "HRV": {
+      "Assoc. Prof. Dr. Vanja Smokvina – University of Rijeka": "https://portal.uniri.hr/portfelj/1097",
+      "Assoc. Prof. Dr. Višeslav Raos – University of Zagreb": "https://www.fpzg.unizg.hr/djelatnik/viseslav.raos",
+      "Dr. Senada Šelo Šabić – Institute for Development and International Relations (IRMO), Zagreb": "https://irmo.hr/staff/senada-selo-sabic/",
+      "Prof. Dr. Dejan Jović – University of Zagreb": "https://www.fpzg.unizg.hr/djelatnik/dejan.jovic",
+      "Prof. Dr. Igor Vidačak – University of Zagreb": "https://www.fpzg.unizg.hr/djelatnik/igor.vidacak"
+    },
+    "HUN": {
+      "Assoc. Prof. Dr. Beáta Huszka – Eötvös Loránd University (ELTE)": "https://tatk.elte.hu/en/staff/beata-huszka",
+      "Dr. András Bíró-Nagy – Eötvös Loránd University (ELTE)": "https://politikatudomany.tk.elte.hu/en/researcher/biro-nagy-andras",
+      "Dr. Annamária Sebestyén – Eötvös Loránd University (ELTE)": "https://politikatudomany.tk.elte.hu/en/researcher/sebestyen-annamaria",
+      "Prof. Dr. Boglárka Koller – Ludovika University of Public Service": "https://www.uni-nke.hu/document/uni-nke-hu/NKE_önéletrajz_magyar_Koller_Boglarka.pdf",
+      "Prof. Dr. Péter Balázs – Central European University, Vienna": "https://cens.ceu.edu/people/peter-balazs"
+    },
+    "IRL": {
+      "Prof. Dr. Aidan Regan – University College Dublin": "https://people.ucd.ie/aidan.regan",
+      "Prof. Dr. Brigid Laffan – European University Institute": "https://www.eui.eu/people?id=brigid-laffan",
+      "Prof. Dr. Diarmuid Torney – Dublin City University": "https://www.dcu.ie/lawandgovernment/people/diarmuid-torney",
+      "Prof. Dr. Federico Fabbrini – Dublin City University": "https://www.dcu.ie/lawandgovernment/people/federico-fabbrini",
+      "Prof. Dr. John O'Brennan – Maynooth University": "https://www.maynoothuniversity.ie/faculty-social-sciences/our-people/john-obrennan"
+    },
+    "ITA": {
+      "Dr. Nicola Maggini – University of Bologna": "https://www.unibo.it/sitoweb/nicola.maggini2",
+      "Prof. Dr. Erik Jones – European University Institute": "https://www.eui.eu/people?id=erik-jones",
+      "Prof. Dr. Giovanni Orsina – Luiss Guido Carli University": "https://sog.luiss.it/faculty/giovanni-orsina",
+      "Prof. Dr. Marco Brunazzo – University of Trento": "https://webapps.unitn.it/du/it/Persona/PER0003432/Curriculum",
+      "Prof. Dr. Sergio Fabbrini – Luiss Guido Carli University": "https://sog.luiss.it/it/faculty/sergio-fabbrini"
+    },
+    "LTU": {
+      "Assoc. Prof. Dr. Ingrida Unikaitė-Jakuntavičienė – Vytautas Magnus University": "https://pmdf.vdu.lt/en/about-the-faculty/department-of-political-science/",
+      "Assoc. Prof. Dr. Justinas Lingevičius – Vilnius University": "https://www.tspmi.vu.lt/en/zmogus/13691/",
+      "Prof. Dr. Margarita Šešelgytė – Vilnius University": "https://www.tspmi.vu.lt/en/zmogus/margarita-seselgyte/",
+      "Prof. Dr. Mindaugas Jurkynas – Vytautas Magnus University": "https://pmdf.vdu.lt/wp-content/uploads/2025/10/cv-Jurkynas-2025-ENG.pdf",
+      "Prof. Dr. Ramūnas Vilpišauskas – Vilnius University": "https://www.tspmi.vu.lt/en/zmogus/ramunas-vilpisauskas/"
+    },
+    "LTV": {
+      "Assoc. Prof. Dr. Daunis Auers – University of Latvia": "https://research.lu.lv/lv/persons/daunis-auers/",
+      "Assoc. Prof. Dr. Kārlis Bukovskis – Rīga Stradiņš University": "https://science.rsu.lv/en/persons/kārlis-bukovskis-3/",
+      "Dr. Lelde Metla-Rozentāle – Rīga Stradiņš University": "https://www.rsu.lv/en/lelde-metla-rozentale",
+      "Prof. Dr. Jānis Ikstens – University of Latvia": "https://www.szfizstade.lu.lv/ikstens.html",
+      "Prof. Dr. Toms Rostoks – University of Latvia": "https://research.lu.lv/en/persons/toms-rostoks/"
+    },
+    "LUX": {
+      "Assoc. Prof. Dr. Anna-Lena Högenauer – University of Luxembourg": "https://www.uni.lu/fhse-en/people/anna-lena-hogenauer/",
+      "Dr. André P. DeBattista – University of Malta": "https://www.um.edu.mt/profile/andredebattista",
+      "Dr. Raphaël Kies – University of Luxembourg": "https://www.uni.lu/fhse-en/people/raphael-kies/",
+      "Prof. Dr. Mark Harwood – University of Malta": "https://www.um.edu.mt/profile/markharwood",
+      "Prof. Dr. Roderick Pace – University of Malta": "https://www.um.edu.mt/profile/roderickpace"
+    },
+    "NED": {
+      "Assoc. Prof. Dr. Hans Vollaard – Utrecht University": "https://research-portal.uu.nl/en/persons/hans-vollaard",
+      "Dr. Dimiter Toshkov – Leiden University": "https://www.universiteitleiden.nl/en/staffmembers/dimiter-toshkov",
+      "Prof. Dr. Ramses Wessel – University of Groningen": "https://research.rug.nl/en/persons/ramses-wessel",
+      "Prof. Dr. Theresa Kuhn – University of Amsterdam": "https://aces.uva.nl/profile/k/u/t.kuhnlancee/t.kuhnlancee.html"
+    },
+    "POL": {
+      "Dr. Natasza Styczyńska – Jagiellonian University": "https://europeistyka.uj.edu.pl/en_GB/pracownicy/natasza-styczynska",
+      "Prof. Dr. Kamil Zajączkowski – University of Warsaw": "https://www.ce.uw.edu.pl/en/about-the-centre/lecturers/kamil-zajaczkowski/",
+      "Prof. Dr. Maria Wincławska – Nicolaus Copernicus University in Toruń": "https://www.wnopib.umk.pl/wydzial/pracownicy-naukowi-wnopib/?id=81025100",
+      "Prof. Dr. Monika Sus – Polish Academy of Sciences": "https://politic.edu.pl/faculty/professor-monika-sus/"
+    },
+    "PRT": {
+      "Assoc. Prof. Dr. Licínia Simão – University of Coimbra": "https://ces.uc.pt/en/ces/pessoas/investigadoras-es/licinia-simao",
+      "Dr. Ana Santos Pinto – NOVA University Lisbon": "https://www.fcsh.unl.pt/en/faculty/ana-santos-pinto/",
+      "Dr. Dina Sebastião – University of Coimbra": "https://apps.uc.pt/mypage/faculty/dina.sebastiao/pt",
+      "Prof. Dr. Maria Raquel Freire – University of Coimbra": "https://ces.uc.pt/en/ces/pessoas/investigadoras-es/maria-raquel-freire",
+      "Prof. Dr. Nuno Severiano Teixeira – NOVA University Lisbon": "https://www.fcsh.unl.pt/en/unidades-investigacao/ipri-en/"
+    },
+    "ROU": {
+      "Assoc. Prof. Dr. Adrian-Gabriel Corpădean – Babeș-Bolyai University Cluj-Napoca": "https://sites.euro.ubbcluj.ro/sdrise/wp-content/uploads/2026/02/CV_Europass_Adrian_Corpadean_ROMANA-feb-2026.pdf",
+      "Assoc. Prof. Dr. Claudiu Tufiș – University of Bucharest": "https://fsp.unibuc.ro/en/claudiu-tufis-en/",
+      "Prof. Dr. Cristian Preda – University of Bucharest": "https://fsp.unibuc.ro/en/cristian-preda-en/",
+      "Prof. Dr. Gabriela Carmen Pascariu – Alexandru Ioan Cuza University of Iași": "https://www.uaic.ro/en/studies/faculties/center-for-european-studies/",
+      "Prof. Dr. Sergiu Mișcoiu – Babeș-Bolyai University Cluj-Napoca": "https://euro.ubbcluj.ro/wp-content/uploads/CV_Sergiu-Miscoiu.pdf"
+    },
+    "SVK": {
+      "Dr. Aneta Világi – Comenius University Bratislava": "https://www.politologiauk.sk/people/vilagi",
+      "Dr. Juraj Marušiak – Slovak Academy of Sciences": "https://upv.sav.sk/mgr-juraj-marusiak-phd/",
+      "Dr. Tomáš Strážay – Slovak Foreign Policy Association": "https://www.sfpa.sk/en/expert/tomas-strazay-2/"
+    },
+    "SVN": {
+      "Assoc. Prof. Dr. Marko Lovec – University of Ljubljana": "https://www.fdv.uni-lj.si/obvestila-in-informacije/imenik-sodelavcev/marko-lovec",
+      "Assoc. Prof. Dr. Petra Weingerl – University of Maribor": "https://www.pf.um.si/en/about/employees/teachers-and-researchers/associate-professors/petra-weingerl/",
+      "Prof. Dr. Danica Fink-Hafner – University of Ljubljana": "https://www.fdv.uni-lj.si/obvestila-in-informacije/imenik-sodelavcev/danica-fink-hafner",
+      "Prof. Dr. Janja Hojnik – University of Maribor": "https://www.pf.um.si/en/about/employees/teachers-and-researchers/full-professors/janja-hojnik/",
+      "Prof. Dr. Jernej Letnar Černič – New University (Nova univerza)": "https://fds.nova-uni.si/imenik/jernej-letnar-cernic/"
+    },
+    "SWE": {
+      "Assoc. Prof. Dr. Andrea Spehar – University of Gothenburg": "https://www.gu.se/en/about/find-staff/andreaspehar",
+      "Assoc. Prof. Dr. Thomas Persson – Uppsala University": "https://www.uu.se/en/contact-and-organisation/staff?query=N96-2050",
+      "Dr. Göran von Sydow – Swedish Institute for European Policy Studies (SIEPS)": "https://sieps.se/en/about-sieps/contact-us/goran-von-sydow/",
+      "Dr. Linda Berg – University of Gothenburg": "https://www.gu.se/en/about/find-staff/lindaberg2",
+      "Dr. Niklas Bremberg – Stockholm University": "https://www.su.se/english/profiles/n/nibr2328"
+    }
+  },
+  "Learning about EU": {
+    "AUT": {
+      "National Europedirect office": "https://europainfo.at/"
+    },
+    "BEL": {
+      "National Europedirect office": "https://belgium.representation.ec.europa.eu/contacter-lunion-europeenne/en-belgique/trouvez-un-centre-europeen-pres-de-chez-vous-en-belgique_fr"
+    },
+    "BUL": {
+      "National Europedirect office": "https://europedirect.bg/"
+    },
+    "CYP": {
+      "National Europedirect office": "https://cyprus.representation.ec.europa.eu/contact-european-union/cyprus/find-eu-centre-near-you-cyprus_en"
+    },
+    "CZE": {
+      "National Europedirect office": "https://www.europedirect.cz/info-centra"
+    },
+    "DNK": {
+      "National Europedirect office": "https://denmark.representation.ec.europa.eu/kontakt-den-europaeiske-union/kontakter-i-danmark/find-et-eu-center-taet-pa-dig-i-danmark_da?prefLang=es"
+    },
+    "ESP": {
+      "National Europedirect office": "https://spain.representation.ec.europa.eu/index_es"
+    },
+    "EST": {
+      "National Europedirect office": "https://estonia.representation.ec.europa.eu/kontaktandmed/kontaktandmed-eestis/leidke-lahim-eli-keskus_et"
+    },
+    "FIN": {
+      "National Europedirect office": "https://finland.representation.ec.europa.eu/ota-yhteytta-euroopan-unioniin/yhteystiedot-suomessa/eun-yhteyspisteet-suomessa_fi"
+    },
+    "FRA": {
+      "European Studies - Science Po": "https://www.sciencespo.fr/ecole-affaires-publiques/en/academics/masters/master-european-affairs/",
+      "European Studies - Université de Strasbourg": "https://formations.unistra.fr/fr/formations/master-MAS/master-etudes-europeennes-et-internationales-ME67.html",
+      "National Europedirect office": "https://france.representation.ec.europa.eu/points-de-contact-en-france_fr"
+    },
+    "GER": {
+      "National Europedirect office": "https://germany.representation.ec.europa.eu/europe-direct_de"
+    },
+    "GRC": {
+      "National Europedirect office": "https://greece.representation.ec.europa.eu/epikoinonia-me-tin-ee/se-oli-tin-eyropaiki-enosi/breite-konta-sas-ena-kentro-tis-ee-stin-ellada_el"
+    },
+    "HRV": {
+      "National Europedirect office": "https://european-union.europa.eu/contact-eu/meet-us/find-closest-europe-direct-centre_hr"
+    },
+    "HUN": {
+      "National Europedirect office": "https://hungary.representation.ec.europa.eu/lepjen-kapcsolatba-az-europai-unioval/magyarorszagon/keressen-egy-eu-kozpontot-az-kozeleben-magyarorszagon_hu"
+    },
+    "IRL": {
+      "National Europedirect office": "https://ireland.representation.ec.europa.eu/contact-european-union/contacts-ireland/find-eu-centre-near-you_en"
+    },
+    "ITA": {
+      "National Europedirect office": "https://italy.representation.ec.europa.eu/contatti/europe-direct_it"
+    },
+    "LTH": {
+      "National Europedirect office": "https://eudirect.lt/"
+    },
+    "LTV": {
+      "National Europedirect office": "https://latvia.representation.ec.europa.eu/kontakti/es-kontakti-latvija/atrodiet-sev-tuvako-es-centru-latvija_lv"
+    },
+    "LUX": {
+      "National Europedirect office": "https://luxembourg.representation.ec.europa.eu/points-de-contact-en-luxembourg_fr"
+    },
+    "MLT": {
+      "National Europedirect office": "https://sem.gov.mt/"
+    },
+    "NED": {
+      "National Europedirect office": "https://netherlands.representation.ec.europa.eu/contact-0/nederland/eu-informatiepunten-jouw-buurt_nl"
+    },
+    "POL": {
+      "National Europedirect office": "https://poland.representation.ec.europa.eu/kontakt/kontakt-w-polsce/unia-europejska-blisko-ciebie_pl"
+    },
+    "PRT": {
+      "National Europedirect office": "https://portugal.representation.ec.europa.eu/contactos/em-portugal/encontre-um-centro-da-ue-perto-de-si-em-portugal_pt"
+    },
+    "ROU": {
+      "National Europedirect office": "https://romania.representation.ec.europa.eu/puncte-de-contact-europene-romania_ro"
+    },
+    "SVK": {
+      "National Europedirect office": "https://slovakia.representation.ec.europa.eu/kontakt/na-slovensku/najdite-najblizsie-centrum-eu-na-slovensku_sk"
+    },
+    "SVN": {
+      "National Europedirect office": "https://europedirect.si/o-nas/"
+    },
+    "SWE": {
+      "National Europedirect office": "https://sweden.representation.ec.europa.eu/kontakta-europeiska-unionen/kontakt-i-sverige/hitta-ett-eu-centrum-nara-dig-i-sverige_sv"
+    }
+  },
+  "Think Tanks": {
+    "AUT": {
+      "Agenda Austria": "https://www.agenda-austria.at/",
+      "Austrian Institute for International Affairs (oiip)": "https://www.oiip.ac.at/en/",
+      "Austrian Institute of Economic Research (WIFO)": "https://www.wifo.ac.at/en/",
+      "Austrian Society for European Policy (ÖGfE)": "https://oegfe.at/",
+      "Institut für Europa- und Sicherheitspolitik (AIES)": "https://www.aies.at/",
+      "Institute for Advanced Studies (IHS)": "https://www.ihs.ac.at/",
+      "Institute for the Danube Region and Central Europe (IDM)": "https://www.idm.at/",
+      "Vienna Institute for International Economic Studies (wiiw)": "https://wiiw.ac.at/"
+    },
+    "BEL": {
+      "Bruegel": "https://www.bruegel.org/",
+      "Brussels School of Governance (BSoG)": "https://www.brussels-school.be/",
+      "Centre for European Policy Studies (CEPS)": "https://www.ceps.eu/",
+      "Egmont – Royal Institute for International Relations": "https://egmontinstitute.be/",
+      "European Social Observatory (OSE)": "https://ose.be/en/",
+      "Wilfried Martens Centre for European Studies": "https://www.martenscentre.eu/"
+    },
+    "BUL": {
+      "Center for the Study of Democracy (CSD)": "https://csd.eu/",
+      "Centre for Liberal Strategies (CLS)": "https://cls-sofia.org/",
+      "European Council on Foreign Relations (ECFR) – Sofia office": "https://ecfr.eu/sofia/",
+      "Institute for Market Economics (IME)": "https://ime.bg/en/",
+      "Institute for Regional and International Studies (IRIS)": "https://iris-bg.org/index.php",
+      "Southeast European Leadership for Development and Integrity (SELDI)": "https://seldi.net/publications/"
+    },
+    "CYP": {
+      "Cyprus Center for European and International Affairs (CCEIA)": "https://www.unic.ac.cy/cceia/",
+      "Cyprus Policy Center (Eastern Mediterranean University)": "https://www.emu.edu.tr/en/academics/research/research-centers/cyprus-policy-center/1268",
+      "Economics Research Centre (CypERC), University of Cyprus": "https://www.ucy.ac.cy/erc/?lang=en",
+      "Institute for the Future (IFF), University of Nicosia": "https://www.unic.ac.cy/iff/",
+      "PRIO Cyprus Centre": "https://www.prio.org/centres/cyprus",
+      "The Cyprus Institute": "https://www.cyi.ac.cy/"
+    },
+    "CZE": {
+      "Association for International Affairs (AMO)": "https://amo.cz/en",
+      "EUROPEUM Institute for European Policy": "https://www.europeum.org/en/",
+      "Institute of International Relations Prague (IIR)": "https://www.iir.cz/en/history",
+      "PAQ Research": "https://www.paqresearch.cz/",
+      "Prague Security Studies Institute (PSSI)": "https://www.pssi.cz/"
+    },
+    "DNK": {
+      "CEPOS": "https://cepos.dk/english/",
+      "CONCITO": "https://concito.dk/en",
+      "Danish Economic Councils (DØRS)": "https://dors.dk/english",
+      "Danish Institute for International Studies (DIIS)": "https://research.diis.dk/en/",
+      "Kraka Economics": "https://www.kraka-economics.dk/",
+      "Think Tank EUROPA (Tænketanken EUROPA)": "https://thinkeuropa.dk/"
+    },
+    "ESP": {
+      "CIDOB – Barcelona Centre for International Affairs": "https://www.cidob.org/",
+      "ESADE Center for Global Economy and Geopolitics (EsadeGeo)": "https://www.esade.edu/ecpol/en/",
+      "Fedea (Fundación de Estudios de Economía Aplicada)": "https://fedea.net/",
+      "Funcas (Funcas Europe)": "https://www.funcas.es/",
+      "Fundación Alternativas": "https://www.fundacionalternativas.org/",
+      "Fundación FAES": "https://fundacionfaes.org/",
+      "Instituto Español de Estudios Estratégicos (IEEE-CESEDEN)": "https://www.defensa.gob.es/ceseden/instituto-espa%C3%B1ol-de-estudios-estrat%C3%A9gicos",
+      "Real Instituto Elcano": "https://www.realinstitutoelcano.org/"
+    },
+    "EST": {
+      "Estonian Foresight Centre (Arenguseire Keskus)": "https://arenguseire.ee/en/",
+      "Estonian Institute of Economic Research (Konjunktuuriinstituut)": "https://ki.ee/en/",
+      "International Centre for Defence and Security (ICDS)": "https://icds.ee/en/",
+      "NATO Cooperative Cyber Defence Centre of Excellence (CCDCOE)": "https://ccdcoe.org/",
+      "Praxis Center for Policy Studies": "https://praxis.ee/en"
+    },
+    "FIN": {
+      "Demos Helsinki": "https://demoshelsinki.fi/en/",
+      "ETLA Economic Research": "https://www.etla.fi/en/",
+      "EVA – Finnish Business and Policy Forum": "https://www.eva.fi/en/",
+      "Finnish Institute of International Affairs (FIIA)": "https://fiia.fi/en/",
+      "Labour Institute for Economic Research (LABORE)": "https://labore.fi/en/",
+      "Sitra": "https://www.sitra.fi/en/"
+    },
+    "FRA": {
+      "Conseil d'analyse économique (CAE)": "https://cae-eco.fr/",
+      "Fondation pour l'innovation politique (Fondapol)": "https://www.fondapol.org/en/",
+      "Fondation pour la recherche stratégique (FRS)": "https://www.frstrategie.org/",
+      "Fondation Robert Schuman": "https://www.robert-schuman.eu/en",
+      "Institut français des relations internationales (Ifri)": "https://www.ifri.org/fr",
+      "Institut Montaigne": "https://www.institutmontaigne.org/en",
+      "Jacques Delors Institute": "https://institutdelors.eu/en/",
+      "OFCE – Observatoire français des conjonctures économiques": "https://www.ofce.sciences-po.fr/"
+    },
+    "GER": {
+      "Bertelsmann Stiftung": "https://www.bertelsmann-stiftung.de/de/startseite",
+      "German Council on Foreign Relations (DGAP)": "https://dgap.org/en",
+      "German Institute for Economic Research (DIW Berlin)": "https://www.diw.de/en",
+      "German Institute for International and Security Affairs (SWP)": "https://www.swp-berlin.org/en/",
+      "ifo Institute": "https://www.ifo.de/en/ifo-homepage",
+      "Institut der deutschen Wirtschaft (IW)": "https://www.iwkoeln.de/en.html",
+      "Institut für Europäische Politik (IEP)": "https://iep-berlin.de/en/",
+      "Jacques Delors Centre (Hertie School)": "https://www.delorscentre.eu/en/"
+    },
+    "GRC": {
+      "Dianeosis": "https://www.dianeosis.org/en/",
+      "Foundation for Economic and Industrial Research (IOBE)": "https://iobe.gr/",
+      "Hellenic Centre for European Studies (EKEM)": "https://uia.org/s/or/en/1100034727",
+      "Hellenic Foundation for European and Foreign Policy (ELIAMEP)": "https://www.eliamep.gr/en/",
+      "Institute of International Economic Relations (IDOS)": "https://idos.gr/?lang=en"
+    },
+    "HRV": {
+      "Centre for Public Policy and Economic Analysis (CEA)": "https://www.cea-policy.hr/croatia-public-policy-think-tank/",
+      "Faculty of Political Science, University of Zagreb (FPZG)": "https://www.fpzg.unizg.hr/",
+      "Institute for Development and International Relations (IRMO)": "https://irmo.hr/home-2/",
+      "Institute of Economics, Zagreb (EIZG)": "https://www.eizg.hr/",
+      "Institute of Public Finance (IJF)": "https://www.ijf.hr/eng/"
+    },
+    "HUN": {
+      "Hungarian Institute of International Affairs (HIIA)": "https://hiia.hu/",
+      "MCC Brussels (Mathias Corvinus Collegium)": "https://brussels.mcc.hu/",
+      "Policy Solutions": "https://policysolutions.eu/",
+      "Political Capital": "https://politicalcapital.hu/index_gb.php",
+      "Republikon Institute": "https://en.republikon.hu/",
+      "Századvég Foundation": "https://szazadveg.hu/en/"
+    },
+    "IRL": {
+      "Collins Institute": "https://www.collinsinstitute.ie/",
+      "Economic and Social Research Institute (ESRI)": "https://www.esri.ie/",
+      "Institute of International and European Affairs (IIEA)": "https://www.iiea.com/",
+      "Nevin Economic Research Institute (NERI)": "https://www.nerinstitute.net/",
+      "Progress Ireland": "https://progressireland.org/",
+      "TASC – Think-tank for Action on Social Change": "https://www.tasc.ie/"
+    },
+    "ITA": {
+      "Aspen Institute Italia": "https://www.aspeninstitute.it/",
+      "Centro Studi Confindustria": "https://www.confindustria.it/centro-studi/",
+      "Centro Studi sul Federalismo (CSF)": "https://www.csfederalismo.it/en/",
+      "Fondazione Luigi Einaudi": "https://www.fondazioneluigieinaudi.it/",
+      "Istituto Affari Internazionali (IAI)": "https://www.iai.it/",
+      "Istituto per gli Studi di Politica Internazionale (ISPI)": "https://www.ispionline.it/",
+      "LUISS Institute for European Analysis and Policy (LEAP)": "https://leap.luiss.it/"
+    },
+    "LTH": {
+      "Geopolitics and Security Studies Center (GSSC)": "https://www.gssc.lt/en/",
+      "Institute of European Right (IER)": "https://www.institute.lt/",
+      "Institute of International Relations and Political Science (TSPMI), Vilnius University": "https://www.tspmi.vu.lt/en/",
+      "Lithuanian Free Market Institute (LLRI)": "https://en.llri.lt/",
+      "STRATA – Government Strategic Analysis Center": "https://strata.gov.lt/en/",
+      "Vilnius Institute for Policy Analysis (VIPA)": "https://vilniusinstitute.lt/"
+    },
+    "LTV": {
+      "Centre for East European Policy Studies (CEEPS, formerly APPC)": "https://appc.lv/en/homepage/",
+      "Centre for Security and Strategic Research (National Defence Academy of Latvia)": "https://www.researchlatvia.gov.lv/en/centre-security-and-strategic-research",
+      "Latvian Institute of International Affairs (LIIA)": "https://liia.lv/en/home",
+      "Latvian Transatlantic Organization (LATO)": "https://www.lato.lv/",
+      "Providus": "https://providus.lv/en/"
+    },
+    "LUX": {
+      "Fondation IDEA": "https://www.fondation-idea.lu/",
+      "Luxembourg Centre for Contemporary and Digital History (C²DH)": "https://www.uni.lu/c2dh-en/",
+      "Luxembourg House of Financial Technology (LHoFT)": "https://lhoft.com/",
+      "Luxembourg Institute of Science and Technology (LIST)": "https://www.list.lu/",
+      "Luxembourg Institute of Socio-Economic Research (LISER)": "https://www.liser.lu/"
+    },
+    "MLT": {
+      "Institute for European Studies, University of Malta": "https://www.um.edu.mt/europeanstudies/",
+      "Malta Business Bureau (MBB)": "https://mbb.org.mt/",
+      "Mediterranean Academy of Diplomatic Studies (MEDAC)": "https://www.um.edu.mt/medac/"
+    },
+    "NED": {
+      "Clingendael – Netherlands Institute of International Relations": "https://www.clingendael.org/",
+      "European Centre for Development Policy Management (ECDPM)": "https://ecdpm.org/",
+      "Netherlands Institute for Multiparty Democracy (NIMD)": "https://nimd.org/",
+      "Netherlands Scientific Council for Government Policy (WRR)": "https://www.wrr.nl/",
+      "Social and Economic Council of the Netherlands (SER)": "https://www.ser.nl/nl",
+      "The Hague Centre for Strategic Studies (HCSS)": "https://hcss.nl/"
+    },
+    "POL": {
+      "CASE – Center for Social and Economic Research": "https://case-research.eu/about-us/",
+      "Centre for Eastern Studies (OSW)": "https://www.osw.waw.pl/en",
+      "Institute of Public Affairs (ISP)": "https://www.ipsa.org/profile/institute-public-affairs",
+      "Polish Economic Institute (PIE)": "https://pie.net.pl/en/",
+      "Polish Institute of International Affairs (PISM)": "https://pism.pl/",
+      "WiseEuropa": "https://wise-europa.eu/en/home/"
+    },
+    "PRT": {
+      "Centro de Estudos Europeus – Universidade Católica Portuguesa": "https://www.ucp.pt/",
+      "Fundação Francisco Manuel dos Santos (FFMS)": "https://ffms.pt/en",
+      "Institute of Public Policy – Lisbon (IPP)": "https://www.ipp-jcs.org/en/home-page_en/",
+      "Instituto da Defesa Nacional (IDN)": "https://www.idn.gov.pt/en"
+    },
+    "ROU": {
+      "Aspen Institute Romania": "https://www.aspeninstitute.ro/",
+      "Expert Forum (EFOR)": "https://expertforum.ro/en/",
+      "GlobalFocus Center": "https://www.global-focus.eu/",
+      "New Strategy Center": "https://newstrategycenter.ro/en/",
+      "Romanian Centre for European Policies (CRPE)": "https://www.crpe.ro/en/about-us/",
+      "Societatea Academică din România (SAR)": "https://www.romaniacurata.ro/sar/"
+    },
+    "SVK": {
+      "Cyber Security Intelligence": "https://www.cybersecurityintelligence.com/",
+      "GLOBSEC": "https://www.globsec.org/",
+      "INEKO": "https://ineko.sk/",
+      "Institute for Public Affairs (IVO)": "https://www.ivo.sk/106/en/home",
+      "MESA10": "https://mesa10.org/",
+      "Slovak Foreign Policy Association (SFPA)": "https://www.sfpa.sk/en/"
+    },
+    "SVN": {
+      "Centre of International Relations (CIR), Faculty of Social Sciences, University of Ljubljana": "https://www.fdv.uni-lj.si/en/research/research-centres/department-of-political-science/centre-of-international-relations",
+      "Faculty of Public Administration, University of Ljubljana": "https://www.uni-lj.si/en/university/member-faculties-and-academies-ul/faculty-of-public-administration",
+      "International Institute for Strategic Studies (IISS)": "https://www.iiss.org/",
+      "Peace Institute": "https://www.mirovni-institut.si/en/",
+      "University of Ljubljana – Research (generic page)": "https://www.uni-lj.si/en/research"
+    },
+    "SWE": {
+      "Fores": "https://www.fores.se/",
+      "Research Institute of Industrial Economics (IFN)": "https://www.ifn.se/en/about-ifn/",
+      "SNS – Centre for Business and Policy Studies": "https://www.sns.se/en",
+      "Stockholm Free World Forum (Frivärld)": "https://frivarld.se/",
+      "Swedish Institute for European Policy Studies (SIEPS)": "https://sieps.se/en/",
+      "Swedish Institute of International Affairs (UI)": "https://www.ui.se/english/about/",
+      "Timbro": "https://timbro.se/"
+    }
+  }
+}
