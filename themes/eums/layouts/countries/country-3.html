@@ -601,11 +601,11 @@
         <!--{{ $rss := dict }}{{ $rss1 := dict }}{{ $rss2 := dict }}{{ range
         resources.Match "rss/*.xml" }}{{ $rss := readFile . }}{{ end }}
         -->
-        {{ $url := "https://www.lefigaro.fr/rss/figaro_international.xml?v=$weekday" }}
+        {{ $url := "https://www.lefigaro.fr/rss/figaro_international.xml?v=2" }}
         {{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf "%s"
         . }} {{ else with .Value }} {{ $rss1 = .Content | transform.Unmarshal }}
         {{ else }} {{ errorf "Unable to get remote resource %q" $url }} {{ end
-        }} {{ end }}{{ $url := "https://www.lemonde.fr/europe/rss_full.xml?v=$weekday"
+        }} {{ end }}{{ $url := "https://www.lemonde.fr/europe/rss_full.xml?v=2"
         }} {{ with try (resources.GetRemote $url) }} {{ with .Err }} {{ errorf
         "%s" . }} {{ else with .Value }} {{ $rss2 = .Content |
         transform.Unmarshal }} {{ else }}
